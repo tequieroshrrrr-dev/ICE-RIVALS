@@ -1,0 +1,15 @@
+/*
+!/.gitignore
+!/README.md
+!/THIRD_PARTY.md
+!/ICE Rival R76.cmd
+!/Start-ICE-Rival.ps1
+!/dist/
+.env*
+*.log
+*.key
+*.pem
+*.dat
+*.bak
+.DS_Store
+Thumbs.db

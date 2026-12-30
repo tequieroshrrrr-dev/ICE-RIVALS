@@ -1,0 +1,7 @@
+.shot-meter{width:250px;height:auto;min-height:43px;padding:9px 10px 8px;pointer-events:none}
+.shot-meter>div:first-child{font-size:8px;letter-spacing:.55px;gap:8px}
+.shot-meter .shot-track{display:block;position:relative;height:7px;margin-top:8px;border-radius:4px;background:linear-gradient(to right,#e7584f 0%,#e7584f 38%,#e8b457 38%,#e8b457 var(--green-start,58%),#5dc88f var(--green-start,58%),#5dc88f var(--green-end,76%),#e8b457 var(--green-end,76%),#e8b457 88%,#e7584f 88%,#e7584f 100%)}
+.shot-track i{display:block;position:absolute;top:-3px;height:13px;width:3px;background:#fff;box-shadow:0 0 4px #000;transform:translateX(-50%)}
+.shot-meter[data-grade=good] #shotLabel{color:#82e7af}
+.shot-meter[data-grade=over] #shotLabel,.shot-meter[data-grade=early] #shotLabel{color:#ff9b90}
+@media(max-width:700px){.mobile-input .shot-meter{width:206px}.mobile-input .shot-meter>div:first-child{font-size:7px}}

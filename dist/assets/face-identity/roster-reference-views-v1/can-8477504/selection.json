@@ -1,0 +1,66 @@
+{
+  "playerId": "can-8477504",
+  "photos": [
+    {
+      "view": "front",
+      "file": "front.png",
+      "kind": "photograph",
+      "source": "Official NHL portrait, NHL id 8477504",
+      "sourceSHA256": "2e5612b4243ff62e5c967d02cfb7580b3b2396da80c5535dae6d06b5848cb508",
+      "yawDegrees": -1.8
+    },
+    {
+      "view": "quarterLeft",
+      "file": "generated-turnaround-v1.webp",
+      "kind": "generated",
+      "roi": [
+        0,
+        0,
+        0.5,
+        0.5
+      ],
+      "source": "Built-in image generation, official frontal portrait as identity reference",
+      "sourceSHA256": "e30e100c3c27e151e384637f32f6ce2978c6b44d64f356f2e1c3178eb322d95e",
+      "yawDegrees": -23.6,
+      "originalSourceSHA256": "82699809d02c4ba2f2790a4c51be90568c0ec24bb7fbb6e5979955bfcac875fb",
+      "encoding": "lossless-webp"
+    },
+    {
+      "view": "quarterRight",
+      "file": "generated-turnaround-v1.webp",
+      "kind": "generated",
+      "roi": [
+        0.5,
+        0,
+        0.5,
+        0.5
+      ],
+      "source": "Built-in image generation, official frontal portrait as identity reference",
+      "sourceSHA256": "e30e100c3c27e151e384637f32f6ce2978c6b44d64f356f2e1c3178eb322d95e",
+      "yawDegrees": 22.6,
+      "originalSourceSHA256": "82699809d02c4ba2f2790a4c51be90568c0ec24bb7fbb6e5979955bfcac875fb",
+      "encoding": "lossless-webp"
+    },
+    {
+      "view": "right",
+      "file": "generated-turnaround-v1.webp",
+      "kind": "generated",
+      "roi": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "source": "Built-in image generation, official frontal portrait as identity reference",
+      "sourceSHA256": "e30e100c3c27e151e384637f32f6ce2978c6b44d64f356f2e1c3178eb322d95e",
+      "yawDegrees": 51.7,
+      "originalSourceSHA256": "82699809d02c4ba2f2790a4c51be90568c0ec24bb7fbb6e5979955bfcac875fb",
+      "encoding": "lossless-webp"
+    }
+  ],
+  "warnings": [
+    "left: Reference must show one clear face",
+    "Сгенерированные ракурсы — художественные оценки; не реальные фотографии и не измерения головы."
+  ],
+  "likenessApproved": false
+}

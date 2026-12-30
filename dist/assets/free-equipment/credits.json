@@ -1,0 +1,83 @@
+{
+  "title": "ICE RIVAL — free character asset review",
+  "date": "2026-10-24",
+  "acquisitionCost": 0,
+  "status": "Local review. No publication of this assembly yet.",
+  "distribution": "Model GLBs obtained from the official AllenAI Objaverse distribution; each asset retains its individual licence.",
+  "distributionUrl": "https://huggingface.co/datasets/allenai/objaverse",
+  "assets": [
+    {
+      "runtimeFile": "skates.glb",
+      "title": "Ice Hockey Skate",
+      "author": "Lassi Kaukonen / thesidekick",
+      "source": "https://sketchfab.com/3d-models/eb2f87f7efc74cfd91167bbf91be186b",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Metre scale, ankle datum, simplification, mirrored pair with corrected winding, material adjustment. Lower dark scan band removed; white holder retained and capped. Added separate 3 mm steel runners. Boot, laces and tongue retain scanned geometry and textures."
+    },
+    {
+      "runtimeFile": "helmet.glb",
+      "title": "Hockey",
+      "author": "Digital Army / virtuallvr",
+      "source": "https://sketchfab.com/3d-models/fab58a64dd5f4f05bdbebdb997299e35",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Metre scale, skull datum, simplification, 1024 px textures. Runtime fit to existing head, chinstrap shortened, national shell colours. Existing separate half visor retained; visor is not part of the downloaded helmet."
+    },
+    {
+      "runtimeFile": "jersey.glb",
+      "title": "T-shirt - Lengan Panjang",
+      "author": "Ikal.Ichwan",
+      "source": "https://sketchfab.com/3d-models/86d4292baa6c489ab5fab374bf803106",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Long-sleeve garment donor fitted over existing body and padding; skin weights transferred to existing 53-bone skeleton, hem/cuffs corrected, neutral material replaced by project team design. Not a scan of an official national-team jersey."
+    },
+    {
+      "runtimeFile": [
+        "fabric-normal.jpg",
+        "fabric-roughness.jpg"
+      ],
+      "title": "Fabric030",
+      "author": "ambientCG",
+      "source": "https://ambientcg.com/view?id=Fabric030",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "1K OpenGL normal and roughness maps used as repeating fabric detail."
+    },
+    {
+      "title": "Existing human body, eye meshes, skeleton and base shorts",
+      "author": "MakeHuman system assets / Kasper Olesen pipeline",
+      "source": "https://www.makehumancommunity.org/",
+      "license": "CC0 1.0 asset data",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "projectNotice": "../CC0-CHARACTER-LICENSE.md",
+      "changes": "Existing game body and shorts retained with current fit and rig. This is not a newly acquired player likeness."
+    }
+  ],
+  "remainingProjectParts": [
+    "gloves",
+    "stick",
+    "visor",
+    "shin equipment",
+    "team graphics"
+  ],
+  "face": "Existing NHL/FHR portrait projection onto a generic head. Portraits are not CC0/CC BY assets and are not a 3D face scan. This equipment licence manifest does not license portraits or imply player endorsement.",
+  "limits": "These assets are a review assembly, not a claim of AAA quality or zero clipping in all poses. Modern gloves, individual head geometry, goalie equipment and further garment corrections remain separate work.",
+  "derivedLOD": {
+    "date": "2026-10-25",
+    "method": "Blender Decimate, original UV/materials retained",
+    "runtime": [
+      "helmet-lod1.glb",
+      "helmet-lod2.glb",
+      "skates-lod1.glb",
+      "skates-lod2.glb"
+    ],
+    "experimentalNotEnabled": [
+      "jersey-lod1.glb",
+      "jersey-lod2.glb"
+    ],
+    "license": "Same CC BY 4.0 authors and attribution as the corresponding source assets above",
+    "generator": "work/build-skating-lods.py"
+  }
+}

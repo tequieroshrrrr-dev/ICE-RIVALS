@@ -1,0 +1,60 @@
+{
+  "playerId": "rus-8477964",
+  "photos": [
+    {
+      "view": "front",
+      "file": "front.png",
+      "kind": "photograph",
+      "source": "Official NHL portrait, NHL id 8477964",
+      "sourceSHA256": "183ebea92025fba0d07b8a0f821cd630fcdeb20a30490ca7a09697610942557b",
+      "yawDegrees": -1.6
+    },
+    {
+      "view": "quarterLeft",
+      "file": "generated-turnaround-v1.webp",
+      "kind": "generated",
+      "roi": [
+        0,
+        0,
+        0.5,
+        0.5
+      ],
+      "source": "Built-in image generation, official frontal portrait as identity reference",
+      "sourceSHA256": "904740cd0629ced2a7d1b79ba4afc4caa6e2a1e5314cdc590c63792534dec9c0",
+      "yawDegrees": -25.6
+    },
+    {
+      "view": "quarterRight",
+      "file": "generated-turnaround-v1.webp",
+      "kind": "generated",
+      "roi": [
+        0.5,
+        0,
+        0.5,
+        0.5
+      ],
+      "source": "Built-in image generation, official frontal portrait as identity reference",
+      "sourceSHA256": "904740cd0629ced2a7d1b79ba4afc4caa6e2a1e5314cdc590c63792534dec9c0",
+      "yawDegrees": 27.5
+    },
+    {
+      "view": "right",
+      "file": "generated-turnaround-v1.webp",
+      "kind": "generated",
+      "roi": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "source": "Built-in image generation, official frontal portrait as identity reference",
+      "sourceSHA256": "904740cd0629ced2a7d1b79ba4afc4caa6e2a1e5314cdc590c63792534dec9c0",
+      "yawDegrees": 57.2
+    }
+  ],
+  "warnings": [
+    "left: Reference must show one clear face",
+    "Сгенерированные ракурсы — художественные оценки; не реальные фотографии и не измерения головы."
+  ],
+  "likenessApproved": false
+}

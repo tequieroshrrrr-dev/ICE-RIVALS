@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Тренировка · ICE RIVAL R76</title>
+<link rel="stylesheet" href="./academy.css">
+<link rel="icon" href="./favicon.svg">
+<script>
+ const entry=new URL(location.href);
+ for(const [key,value] of Object.entries({era:'2026',assets:'free',models:'r47'}))entry.searchParams.set(key,value);
+ if(location.href!==entry.href)history.replaceState(null,'',entry);
+</script>
+<script type="module" src="./language.js"></script>
+</head>
+<body>
+<input type="hidden" id="irModels" value="r47">
+<header>
+ <a class="brand" href="./?assets=free&amp;era=2026&amp;models=r47" translate="no"><i></i>ICE RIVAL <small>R76</small></a>
+ <h1>Тренировка</h1>
+ <div class="special"><a href="./?era=2026&amp;models=r47&amp;mode=shootout&amp;training=1">Буллиты</a><a href="./?era=2026&amp;models=r47&amp;mode=targets&amp;training=1">Мишени</a></div>
+ <label class="player-select"><span id="flag"></span><select id="player" aria-label="Полевой игрок"></select></label>
+ <a class="exit" href="./?assets=free&amp;era=2026&amp;models=r47">В меню ↗</a>
+</header>
+<main>
+ <aside>
+  <div class="catalog">
+   <div class="section"><label for="category">Упражнения</label><span id="total"></span></div>
+   <select id="category" aria-label="Навык"><option value="">Все навыки</option></select>
+  </div>
+  <nav id="shortcuts" aria-label="Быстрый выбор тренировки">
+   <button data-category="shooting">Броски</button><button data-category="passing">Передачи</button>
+   <button data-category="dekes">Финты</button><button data-category="rush">Выходы</button>
+  </nav>
+  <nav id="lessons" aria-label="Упражнения"></nav>
+  <details class="sources"><summary>Основа программы</summary><p>32 базовых упражнения, 8 игровых связок и 4 выхода на ворота с защитниками.</p><div id="sources"></div></details>
+ </aside>
+ <section class="ice-panel" aria-label="Тренировочный лёд">
+  <div class="ice-top">
+   <div><span id="lesson-index" class="eyebrow"></span><h2 id="lesson-title"></h2></div>
+   <div class="metrics"><span><b id="speed">0,0</b>м/с</span><span><b id="elapsed">0,0</b>сек</span><span><b id="progress">0 / 1</b><span id="metric-label">этапы</span></span><span title="Успешные попытки из завершённых за эту тренировку"><b id="series">0 / 0</b>зачёты</span></div>
+  </div>
+  <div id="viewport">
+   <canvas id="academyCanvas" tabindex="0" aria-label="Тренировка на льду"></canvas>
+   <div id="loading" role="status">Готовим лёд и форму…</div>
+   <div class="view-controls">
+    <select id="camera" aria-label="Камера">
+     <option value="angle">Три четверти</option><option value="front">Спереди</option><option value="side">Сбоку</option><option value="back">Сзади</option><option value="hands">Хват</option><option value="skates">Коньки</option><option value="overview">Маршрут</option>
+    </select>
+    <select id="tempo" aria-label="Темп"><option value="1">×1</option><option value="0.5">×0,5</option><option value="0.25">×0,25</option></select>
+    <button id="record" type="button">Запись</button>
+   </div>
+   <div id="mode-label"></div>
+  </div>
+  <div class="coach">
+   <div class="meter"><i id="meter"></i></div>
+   <div class="timeline">
+    <button id="prev-frame" title="На шаг назад (,)" aria-label="На шаг назад">‹</button>
+    <button id="pause">Пауза</button>
+    <button id="next-frame" title="На шаг вперёд (.)" aria-label="На шаг вперёд">›</button>
+    <input type="range" id="scrub" aria-label="Последние секунды попытки" min="0" max="0" value="0">
+    <output id="clock">0,00 с</output>
+   </div>
+   <p id="cue" role="status"></p>
+   <div class="actions">
+    <button id="demo">Показ тренера</button><button id="manual">Я выполняю</button>
+    <button id="restart">Повторить</button><button id="next">Дальше →</button>
+    <span id="device"></span>
+   </div>
+   <p class="controls">WASD / стрелки — движение · Shift — ускорение · Q / E — клюшка · G — финт · F — отбор · X — пас · Space — бросок · R — заново</p>
+  </div>
+ </section>
+</main>
+<script type="module" src="./academy.js"></script></body></html>

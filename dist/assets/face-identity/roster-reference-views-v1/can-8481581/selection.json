@@ -1,0 +1,55 @@
+{
+  "playerId": "can-8481581",
+  "photos": [
+    {
+      "view": "front",
+      "file": "front.png",
+      "kind": "photograph",
+      "source": "Official NHL portrait, NHL id 8481581",
+      "sourceSHA256": "0537390a62d966de487d48a5aecb20d081b3d758b0290ca6750b02ed01e383ef",
+      "yawDegrees": 0.2
+    },
+    {
+      "view": "quarterLeft",
+      "file": "candidate-9.jpg",
+      "kind": "photograph",
+      "source": "https://www.nhl.com/stars/video/njd-dal-postgame-thomas-harley-6391599562112",
+      "scalpOccluded": true,
+      "sourceSHA256": "1d1a088cc9407a0ac2898b5716c95fe8c884517bf281421880c050d96f6895b7",
+      "yawDegrees": -39.6
+    },
+    {
+      "view": "quarterRight",
+      "file": "generated-turnaround-v1.webp",
+      "kind": "generated",
+      "roi": [
+        0.5,
+        0,
+        0.5,
+        0.5
+      ],
+      "source": "Built-in image generation, official frontal portrait as identity reference",
+      "sourceSHA256": "a048d6f972448427caf3ddc105b9d313caf79c47c1e2dded82bef94026a6b9df",
+      "yawDegrees": 25.9
+    },
+    {
+      "view": "right",
+      "file": "generated-turnaround-v1.webp",
+      "kind": "generated",
+      "roi": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "source": "Built-in image generation, official frontal portrait as identity reference",
+      "sourceSHA256": "a048d6f972448427caf3ddc105b9d313caf79c47c1e2dded82bef94026a6b9df",
+      "yawDegrees": 44.9
+    }
+  ],
+  "warnings": [
+    "На части реальных снимков шлем/кепка скрывают лоб и волосы; это ограничение точности.",
+    "Сгенерированные ракурсы — художественные оценки; не реальные фотографии и не измерения головы."
+  ],
+  "likenessApproved": false
+}

@@ -1,0 +1,177 @@
+{
+  "065c7066f626b9d6f2ba22dd8ac664dae058e37d62c80e836472d2d4454c1d41": {
+    "revision": 2,
+    "method": "eye-axis-upper-brow-contour-v1",
+    "rollDegrees": -5.169540383305591,
+    "landmarks": {
+      "width": 3840,
+      "height": 2880,
+      "cx": 1789.7360801696777,
+      "eyeSpan": 543.6975376588507,
+      "eyes": 1000.1219487190247,
+      "mouth": 1675.0479730362745,
+      "nose": 1419.0357622904621,
+      "chin": 2081.9688186878125,
+      "brow": 784.9888896749966,
+      "forehead": 648.7984623144221,
+      "top": 512.6080349538477
+    },
+    "sourceEyeCenters": [
+      [
+        1518.9930725097656,
+        1024.6163749694824
+      ],
+      [
+        2060.47908782959,
+        975.6275224685669
+      ]
+    ],
+    "sourceBrowContour": [
+      [
+        1253.869743347168,
+        910.4651641845703
+      ],
+      [
+        1286.7375183105469,
+        872.3053550720215
+      ],
+      [
+        1357.7423858642578,
+        850.2869510650635
+      ],
+      [
+        1466.180648803711,
+        855.0550174713135
+      ],
+      [
+        1598.1603240966797,
+        864.9497509002686
+      ],
+      [
+        2313.9308166503906,
+        798.191499710083
+      ],
+      [
+        2245.6800842285156,
+        761.9434833526611
+      ],
+      [
+        2147.0418548583984,
+        751.7843914031982
+      ],
+      [
+        2023.0448913574219,
+        780.4308128356934
+      ],
+      [
+        1881.7341613769531,
+        821.6997528076172
+      ]
+    ],
+    "sourceSHA256": "065c7066f626b9d6f2ba22dd8ac664dae058e37d62c80e836472d2d4454c1d41"
+  },
+  "d063ee76fc6a23c0ed9cdd00ea4f6affad682e26a91daaaf618a46fb08553983": {
+    "revision": 2,
+    "method": "eye-axis-upper-brow-contour-with-artist-hairline-v1",
+    "rollDegrees": -1.4026279015675127,
+    "landmarks": {
+      "width": 640,
+      "height": 640,
+      "cx": 316.6386651992798,
+      "eyeSpan": 82.22830299946656,
+      "eyes": 158.25032234191895,
+      "mouth": 251.3203576833454,
+      "nose": 219.24045813101716,
+      "chin": 312.78801396179347,
+      "brow": 131.3003708175218,
+      "forehead": 84,
+      "top": 46
+    },
+    "sourceEyeCenters": [
+      [
+        275.53683280944824,
+        159.25671577453613
+      ],
+      [
+        357.7404975891113,
+        157.24392890930176
+      ]
+    ],
+    "sourceBrowContour": [
+      [
+        238.3131217956543,
+        141.63959503173828
+      ],
+      [
+        246.07036590576172,
+        135.8333396911621
+      ],
+      [
+        258.72997283935547,
+        132.71020889282227
+      ],
+      [
+        276.21700286865234,
+        134.4007682800293
+      ],
+      [
+        296.3855743408203,
+        137.41722106933594
+      ],
+      [
+        393.7284851074219,
+        137.75545120239258
+      ],
+      [
+        386.16241455078125,
+        132.39412307739258
+      ],
+      [
+        373.7052917480469,
+        130.01911163330078
+      ],
+      [
+        356.8849182128906,
+        132.68260955810547
+      ],
+      [
+        337.22503662109375,
+        136.69954299926758
+      ]
+    ],
+    "sourceSHA256": "d063ee76fc6a23c0ed9cdd00ea4f6affad682e26a91daaaf618a46fb08553983",
+    "measuredLandmarks": {
+      "width": 640,
+      "height": 640,
+      "cx": 316.6386651992798,
+      "eyeSpan": 82.22830299946656,
+      "eyes": 158.25032234191895,
+      "mouth": 251.3203576833454,
+      "nose": 219.24045813101716,
+      "chin": 312.78801396179347,
+      "brow": 131.3003708175218,
+      "forehead": 111.17809770539792,
+      "top": 91.05582459327402
+    },
+    "manualProjection": {
+      "method": "artist-hairline-correspondence",
+      "sourceSHA256": "d063ee76fc6a23c0ed9cdd00ea4f6affad682e26a91daaaf618a46fb08553983",
+      "measuredScan": false,
+      "revisionPolicy": "Projection revision 2 has not been published; original revision 1 landmarks remain the migration baseline.",
+      "landmarks": {
+        "forehead": {
+          "sourceRow": 84,
+          "modelY": 1.612,
+          "uncertaintyPixels": 5,
+          "basis": "Neutral photograph central frontal hairline is approximately original row 80–90; the current groom central hairline is near rest y=1.613."
+        },
+        "top": {
+          "sourceRow": 46,
+          "modelY": 1.655,
+          "uncertaintyPixels": null,
+          "basis": "Continuation above the visible frontal projection, whose mask ends at rest y=1.623; not a measured facial landmark."
+        }
+      }
+    }
+  }
+}

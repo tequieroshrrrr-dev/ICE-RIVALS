@@ -1,0 +1,2 @@
+// Select physical garment shells, never a patch group or its embroidery mesh.
+export function findBaseGarments(root){const found={};root.traverse(o=>{if(!o.isSkinnedMesh||!o.geometry)return;const layer=o.userData.hockeyLayer;if(!['jersey','shorts'].includes(layer))return;let patch=false;for(let p=o;p&&p!==root;p=p.parent)if(p.userData.sewnPatch||p.name==='Sewn_jersey_appliques')patch=true;if(patch)return;if(o.userData.garmentShell||!found[layer])found[layer]=o;});return {jersey:found.jersey,pants:found.shorts};}

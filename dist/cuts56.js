@@ -1,0 +1,60 @@
+// Порядок и ключи из ICE-Rival-Faces/measurements.json. Стороны указаны как на фото.
+// Цвет sRGB без бликов. grey задаёт долю седины, преимущественно у висков.
+// length и side — длина прядей в мм, back — удлинение на затылке, recession — глубина височных углов.
+// Это художественные оценки по портретам photo.png. Скрытая часть затылка оценена по боковому силуэту.
+// part = 0 без пробора, ±0.05 у середины. Отрицательные part и sweep направлены влево на фото.
+export const cuts56 = {
+  // Россия
+  'rus-kucherov': {style:'buzz',color:'#514033',grey:.12,length:6,side:4,back:0,part:0,sweep:0,recession:29,description:'Редкий короткий ёжик, глубокие залысины и узкий тёмный мысок по центру.'},
+  'rus-malkin': {style:'short',color:'#281911',grey:.03,length:35,side:11,back:3,part:0,sweep:-.57,recession:12,description:'Тёмные короткие виски, на лбу небольшая волна влево.'},
+  'rus-8478864': {style:'part',color:'#584134',grey:0,length:76,side:37,back:16,part:-.16,sweep:.29,recession:8,description:'Русые волны с пробором чуть левее середины, боковые пряди заправлены за уши.'},
+  'rus-8479410': {style:'wave',color:'#271919',grey:0,length:83,side:58,back:33,part:-.05,sweep:.23,recession:6,description:'Объёмные тёмные волны с двумя подъёмами над лбом и завитками на висках.'},
+  'rus-orlov': {style:'crop',color:'#281e19',grey:.03,length:21,side:8,back:2,part:0,sweep:.14,recession:9,description:'Густой короткий тёмный верх направлен вперёд, низкий мысок надо лбом.'},
+  'rus-8478009': {style:'curls',color:'#271a13',grey:0,length:34,side:11,back:5,part:0,sweep:.11,recession:5,description:'Мелкие плотные кудри, несколько отдельных завитков падают на лоб.'},
+  'rus-ovechkin': {style:'crop',color:'#543e34',grey:.49,length:22,side:7,back:3,part:0,sweep:.31,recession:16,description:'Короткие пряди вперёд и чуть вправо, серебристые виски, верх темнее.'},
+  'rus-panarin': {style:'flow',color:'#302318',grey:0,length:98,side:55,back:52,part:-.08,sweep:.43,recession:19,description:'Тонкие волны от середины, справа локон на лбу, за ушами торчат лёгкие завитки.'},
+  'rus-8480830': {style:'sweep',color:'#21191a',grey:0,length:64,side:23,back:8,part:0,sweep:.03,recession:11,description:'Тёмный верх зачёсан прямо назад отдельными гребнями, виски приглажены.'},
+  'rus-8484387': {style:'sweep',color:'#996544',grey:0,length:47,side:7,back:2,part:.45,sweep:-.76,recession:7,description:'Медно-русый объём над лбом поднят и уложен влево, виски очень короткие.'},
+  'rus-8483525': {style:'wave',color:'#422d1e',grey:0,length:58,side:16,back:6,part:.32,sweep:-.81,recession:3,description:'Густая волнистая каштановая чёлка низко ложится на левую часть лба.'},
+  'rus-8477501': {style:'sweep',color:'#42332e',grey:.04,length:60,side:21,back:11,part:0,sweep:-.08,recession:10,description:'Ровная открытая линия лба, тёмно-русые пряди плотно зачёсаны назад.'},
+  'rus-8477402': {style:'crop',color:'#38281e',grey:0,length:37,side:10,back:5,part:0,sweep:.34,recession:9,description:'Взъерошенный короткий верх с неровной чёлкой и прядью у левого виска.'},
+  'rus-8477964': {style:'sweep',color:'#4a3423',grey:0,length:57,side:15,back:6,part:0,sweep:-.26,recession:9,description:'Каштановые пряди отведены назад со слабым наклоном влево, виски узкие.'},
+  'rus-8481617': {style:'short',color:'#765035',grey:0,length:17,side:6,back:1,part:0,sweep:-.52,recession:4,description:'Короткая ровная русая стрижка, плоский верх слегка зачёсан влево.'},
+  'rus-8482177': {style:'curls',color:'#36241b',grey:0,length:95,side:61,back:63,part:-.09,sweep:.16,recession:11,description:'Длинные пышные кудри расходятся от пробора, за ушами густые загнутые концы.'},
+  'rus-8481721': {style:'wave',color:'#674636',grey:0,length:45,side:9,back:4,part:-.45,sweep:.73,recession:8,description:'Светло-каштановая волна поднята слева и завёрнута направо, бока короткие.'},
+  'rus-8478500': {style:'flow',color:'#2d211a',grey:0,length:125,side:75,back:85,part:0,sweep:.02,recession:12,description:'Гладкий зачёс назад, длинные тёмные пряди за ушами расходятся почти у воротника.'},
+  'rus-8477507': {style:'flow',color:'#32201c',grey:0,length:98,side:53,back:53,part:0,sweep:.08,recession:9,description:'Верх плотно уложен назад, за ушами видны два округлых тёмных завитка.'},
+  'rus-8478882': {style:'part',color:'#603d28',grey:0,length:50,side:10,back:4,part:.57,sweep:-.89,recession:10,description:'Гладкая каштановая прядь идёт от правого пробора налево вдоль линии лба.'},
+  'rus-8482100': {style:'sweep',color:'#2a211d',grey:0,length:34,side:4,back:1,part:.52,sweep:-.78,recession:7,description:'Короткие бока и поднятый тёмный верх с резким наклоном влево.'},
+  'rus-8482245': {style:'short',color:'#2d211c',grey:0,length:32,side:12,back:5,part:0,sweep:-.65,recession:5,description:'Тёмная компактная стрижка с мягкой волной влево у линии лба.'},
+  'rus-8483490': {style:'sweep',color:'#5b2f1d',grey:0,length:73,side:25,back:14,part:0,sweep:.04,recession:8,description:'Рыжевато-каштановые пряди гладко отведены назад, уши открыты.'},
+  'rus-vasilevskiy': {style:'flow',color:'#554332',grey:0,length:109,side:70,back:68,part:.59,sweep:-.76,recession:12,description:'Длинные русые волосы с правым пробором и мягким объёмом за обоими ушами.'},
+  'rus-8478048': {style:'wave',color:'#271c18',grey:0,length:91,side:64,back:38,part:.44,sweep:-.71,recession:10,description:'Тёмные волны уложены влево и назад, широкие завитки выступают над ушами.'},
+  // Канада
+  'can-8478402': {style:'part',color:'#65462e',grey:0,length:52,side:17,back:8,part:.41,sweep:-.81,recession:10,description:'Тёплый рыжевато-русый верх с пробором справа и пологой волной влево, уши открыты.'},
+  'can-8477492': {style:'part',color:'#704333',grey:0,length:59,side:12,back:5,part:.64,sweep:-.88,recession:10,description:'Чёткий правый пробор, гладкая медно-каштановая волна слева, виски подстрижены.'},
+  'can-crosby': {style:'short',color:'#1b1613',grey:.02,length:36,side:8,back:3,part:0,sweep:-.22,recession:8,description:'Почти чёрный густой верх поднят над ровной линией лба, узкие виски.'},
+  'can-8480069': {style:'crop',color:'#714f32',grey:0,length:39,side:9,back:4,part:0,sweep:-.39,recession:7,description:'Светло-русые заострённые пряди торчат вверх и влево, короткие бока.'},
+  'can-8478038': {style:'short',color:'#55352f',grey:.02,length:32,side:10,back:4,part:-.48,sweep:.77,recession:11,description:'Короткий каштановый верх гладко уложен вправо, на висках плавное сужение.'},
+  'can-8476412': {style:'part',color:'#33261e',grey:0,length:56,side:9,back:5,part:-.58,sweep:.79,recession:9,description:'Густой тёмный валик от левого пробора вправо, виски коротко сняты.'},
+  'can-8477948': {style:'wave',color:'#35221e',grey:0,length:75,side:31,back:15,part:0,sweep:.18,recession:7,description:'Отдельные блестящие волны зачёсаны назад, у правого виска заметный изгиб.'},
+  'can-8477935': {style:'bald',color:'#835438',grey:0,length:0,side:0,back:0,part:0,sweep:0,recession:0,description:'Голова выбрита полностью, без чёлки, височных прядей и видимой границы волос.'},
+  'can-8480018': {style:'sweep',color:'#211613',grey:0,length:53,side:6,back:2,part:-.36,sweep:.81,recession:5,description:'Почти чёрный гладкий верх уходит вправо, короткие виски резко сужаются к ушам.'},
+  'can-8477933': {style:'wave',color:'#211b14',grey:0,length:70,side:22,back:10,part:-.49,sweep:.58,recession:12,description:'Высокая тёмная волна направо и назад, отдельная прядь у левого виска.'},
+  'can-8477500': {style:'short',color:'#291b15',grey:0,length:24,side:6,back:2,part:0,sweep:-.34,recession:18,description:'Короткий тёмный верх чуть смещён влево, заметны глубокие височные углы.'},
+  'can-8484801': {style:'part',color:'#493123',grey:0,length:106,side:65,back:29,part:-.06,sweep:.27,recession:4,description:'Почти центральный пробор, длинные каштановые пряди расходятся дугами над ушами.'},
+  'can-8481581': {style:'sweep',color:'#39251a',grey:0,length:58,side:16,back:9,part:.46,sweep:-.68,recession:8,description:'Гладкая округлая волна влево от правого пробора, тёмные прилегающие виски.'},
+  'can-8482093': {style:'crop',color:'#211919',grey:0,length:36,side:13,back:7,part:.05,sweep:-.14,recession:5,description:'Взъерошенные почти чёрные пряди, небольшой просвет по центру над лбом.'},
+  'can-8477447': {style:'wave',color:'#251b15',grey:0,length:51,side:19,back:9,part:0,sweep:.13,recession:7,description:'Тёмные волнистые волосы зачёсаны назад, короткие завитки у висков.'},
+  'can-8479542': {style:'wave',color:'#76583f',grey:0,length:84,side:53,back:26,part:-.19,sweep:.36,recession:10,description:'Объёмные светло-каштановые волны расходятся от пробора и отгибаются над ушами.'},
+  'can-8476880': {style:'sweep',color:'#361e16',grey:0,length:62,side:14,back:5,part:0,sweep:-.28,recession:10,description:'Высокий тёмно-каштановый гребень с зачёсом назад, открытые короткие виски.'},
+  'can-8477504': {style:'sweep',color:'#50351e',grey:0,length:74,side:38,back:18,part:.50,sweep:-.59,recession:8,description:'Плотная блестящая волна влево и назад, концы слегка выступают у ушей.'},
+  'can-8476892': {style:'sweep',color:'#80674d',grey:0,length:78,side:36,back:17,part:-.25,sweep:.46,recession:11,description:'Светлые пепельно-русые волосы крупными прядями отведены назад и вправо.'},
+  'can-8475913': {style:'part',color:'#291f19',grey:.06,length:47,side:20,back:8,part:.40,sweep:-.70,recession:24,description:'Высокие залысины, тонкий верх зачёсан влево, на правом виске остаётся волна.'},
+  'can-marchand': {style:'part',color:'#221c13',grey:.03,length:64,side:10,back:4,part:.56,sweep:-.94,recession:20,description:'Тёмный косой зачёс влево, тонкая длинная прядь падает у левого виска.'},
+  'can-doughty': {style:'flow',color:'#201b17',grey:.04,length:103,side:65,back:57,part:.08,sweep:-.22,recession:15,description:'Длинные тёмные пряди от середины уходят за уши, тонкие концы загибаются наружу.'},
+  'can-8478483': {style:'part',color:'#271c18',grey:0,length:81,side:37,back:16,part:-.43,sweep:.81,recession:6,description:'Глубокий левый пробор, высокий тёмный верх широкой волной уходит вправо.'},
+  'can-8475311': {style:'part',color:'#6c4629',grey:0,length:61,side:9,back:5,part:.63,sweep:-.89,recession:9,description:'Золотисто-каштановая длинная чёлка уложена влево, виски коротко сняты.'},
+  'can-8480313': {style:'flow',color:'#392017',grey:0,length:77,side:41,back:32,part:.19,sweep:-.38,recession:12,description:'Тёмно-каштановая волна отведена назад, пряди огибают уши и спускаются к шее.'}
+};
+

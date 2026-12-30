@@ -1,0 +1,95 @@
+#iceBreak{
+ border:0;margin:0;padding:0;width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;
+ background:radial-gradient(ellipse at 50% 32%,#203f5d 0,#0a1726 66%,#060f18);color:#eff9ff;
+ overflow:hidden;overscroll-behavior:none;font-family:var(--font);user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;
+}
+#iceBreak::backdrop{background:#07131f}
+.ir-break{
+ --pad:clamp(124px,17vw,174px);width:min(100%,1700px);height:100%;margin:auto;
+ padding:max(14px,env(safe-area-inset-top)) max(2vw,env(safe-area-inset-right)) max(14px,env(safe-area-inset-bottom)) max(2vw,env(safe-area-inset-left));
+ display:grid;grid-template-rows:auto 6px minmax(0,1fr) auto;gap:12px;
+}
+.ir-break header,.ir-break footer,.ir-stats,.ir-actions{display:flex;align-items:center;gap:clamp(8px,2vw,28px)}
+.ir-break header>div:first-child{margin-right:auto}
+.ir-break small{display:block;color:#a6c3d9;letter-spacing:1.55px;font-weight:800;font-size:clamp(10px,1vw,13px);text-transform:uppercase}
+.ir-break h2,.ir-break h3,.ir-stats b{font:800 clamp(24px,3vw,48px)/1.08 var(--display);margin:3px 0 0;text-transform:uppercase;letter-spacing:.01em;font-variant-numeric:tabular-nums}
+.ir-stats{gap:4vw;text-align:right}.ir-stats b{display:block;min-width:3.4em}
+.ir-last .ir-stats>div:last-child b{color:#ff8269}.ir-won [data-pct]{color:#79efd9}
+.ir-break button{background:#243a50;color:#eff9ff;border:1px solid #accde333;border-radius:10px;font-size:clamp(12px,1.1vw,16px);font-weight:800;min-height:44px;padding:10px 16px;touch-action:manipulation;white-space:nowrap;cursor:pointer}
+.ir-break button:active{filter:brightness(1.3)}
+.ir-break [data-audio]{background:none;color:#b1ccdf;min-width:96px}
+.ir-break [data-pause]{min-width:44px;padding-inline:10px;font-weight:900}
+.ir-bar{height:6px;border-radius:3px;background:#4f6979;position:relative}
+.ir-bar div{background:#6ee6ee;border-radius:4px;height:100%}.ir-bar i{position:absolute;height:14px;top:-4px;left:80%;background:#ffcc65;width:3px}
+.ir-stage{position:relative;display:grid;grid-template: minmax(0,1fr) / minmax(0,1fr);place-items:center;min-height:0;min-width:0;gap:clamp(8px,1.6vw,24px)}
+.driving .ir-stage{grid-template-columns:var(--pad) minmax(0,1fr)}
+.ir-field{position:relative;width:100%;height:100%;min-width:0;min-height:0;container-type:size}
+.driving .ir-field{grid-area:1/2}
+.ir-field canvas{
+ position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:block;
+ width:min(100cqw,230.7692cqh);max-width:none;max-height:none;height:auto;touch-action:none;outline:none;
+}
+.ir-stick{display:none}
+.driving .ir-stick{
+ display:grid;grid-area:1/1;place-items:center;position:relative;aspect-ratio:1;width:var(--pad);
+ background:radial-gradient(circle,#183650 0 49%,#15304a 50% 60%,#0c2036 61%);
+ touch-action:none;cursor:grab;border-radius:50%;box-shadow:inset 0 0 0 2px #8bb5cc75,0 6px 12px #020e1a55;
+}
+.ir-stick svg{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
+.ir-stick svg{position:absolute;inset:0;width:100%;color:#bad7eb}
+.ir-stick i{width:38%;aspect-ratio:1;border-radius:50%;background:linear-gradient(145deg,#deffff,#47cfde);box-shadow:inset 0 -3px 4px #09769977,0 3px 15px #041327;pointer-events:none}
+.ir-stick.held{box-shadow:inset 0 0 0 2px #7ef8ff,0 0 20px #47cfde22;cursor:grabbing}
+.ir-message{
+ position:absolute;z-index:1;left:50%;top:50%;transform:translate(-50%,-50%);width:min(98%,550px);
+ background:#071729f5;box-shadow:0 16px 70px #020f2066;border:1px solid #ffffff36;border-radius:18px;text-align:center;padding:clamp(16px,3vw,36px);
+}
+.ir-message small{color:#82e6f4}.ir-message h3{margin:12px auto;font-size:clamp(26px,3vw,41px)}
+.ir-message p{color:#c3d8e6;font-size:clamp(14px,1.25vw,17px);margin:0 auto 22px;max-width:39ch;line-height:1.5}
+.ir-actions{justify-content:center;gap:8px;flex-wrap:wrap}
+.ir-break [data-go]{background:#e54a36;border-color:#ff7966;color:white}
+.ir-break footer{justify-content:space-between;color:#a6c3d9;font-size:clamp(12px,1.2vw,16px)}
+.ir-break strong{color:#ffcf74;white-space:nowrap}
+@media(any-pointer:coarse),(max-width:980px){
+ .ir-break header{gap:8px}.ir-break header button{padding:7px 10px}
+ .ir-stats{gap:2vw}
+}
+@media(max-height:540px){
+ .ir-break{gap:7px;padding-top:max(5px,env(safe-area-inset-top));padding-bottom:max(6px,env(safe-area-inset-bottom))}
+ .ir-break h2,.ir-stats b{font-size:23px}
+ .ir-message{padding:12px}.ir-message h3{margin:6px auto}.ir-message p{margin-bottom:10px;font-size:13px;max-width:52ch}
+ .ir-break footer{font-size:11px}
+}
+@media(orientation:portrait){
+ .ir-break{--pad:clamp(112px,17dvh,155px);gap:10px;padding-left:4vw;padding-right:4vw}
+ .ir-field canvas{width:min(100cqh,230.7692cqw);transform:translate(-50%,-50%) rotate(90deg)}
+ .driving .ir-stage{grid-template:minmax(0,1fr) var(--pad) / minmax(0,1fr);gap:10px}
+ .driving .ir-field{grid-area:1/1/2/-1}
+ .driving .ir-stick{grid-area:2/1;justify-self:center}
+ .ir-break header{display:grid;grid-template-columns:1fr auto auto auto;gap:7px}
+ .ir-break header>div:first-child{grid-column:1/-1}
+ .ir-break header>[data-audio]{grid-column:3}
+ .ir-break header>[data-exit]{grid-column:4}
+ .ir-break h2{font-size:24px}.ir-stats b{font-size:22px;min-width:2.55em}
+ .ir-stats{text-align:left;justify-content:flex-start;gap:4vw}
+ .ir-break small{font-size:10px;letter-spacing:1px}
+ .ir-stats b[data-pct]{min-width:3.25em}
+ .ir-break header button{padding:6px 8px}
+ .ir-break [data-audio]{min-width:78px}
+ .ir-message{padding:21px 14px}
+ .ir-actions button{width:100%}
+ .ir-break footer{gap:4px;font-size:11px}
+}
+@media(orientation:portrait) and (max-width:370px){
+ .ir-break header{gap:4px}.ir-break header button{padding-inline:5px}
+ .ir-break [data-audio]{min-width:67px}.ir-stats{gap:6px}.ir-stats b{font-size:19px}
+}
+@media(orientation:landscape) and (max-width:720px){
+ .ir-break header h2{font-size:18px}.ir-break header small{font-size:9px;letter-spacing:.3px}
+ .ir-stats b{min-width:2.6em;font-size:19px}.ir-break header button{padding-inline:6px}
+ .ir-break [data-audio]{min-width:80px}
+}
+@media(max-height:340px){
+ .ir-break footer{display:none}.ir-break{gap:4px;grid-template-rows:auto 6px minmax(0,1fr)}
+ .ir-message{padding:9px}.ir-message h3{font-size:21px}.ir-message p{margin-bottom:5px}
+}
+.ir-practice-link{display:block;color:#9be7e2;font-weight:700;font-size:14px;padding-block:12px;grid-column:1/-1}

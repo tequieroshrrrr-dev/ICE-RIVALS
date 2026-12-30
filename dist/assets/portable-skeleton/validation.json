@@ -1,0 +1,103 @@
+{
+  "clips": [
+    {
+      "name": "ready",
+      "frames": 61,
+      "duration": 3
+    },
+    {
+      "name": "puck_control",
+      "frames": 61,
+      "duration": 3
+    },
+    {
+      "name": "quick_tap",
+      "frames": 37,
+      "duration": 1.8
+    },
+    {
+      "name": "loaded_wrist",
+      "frames": 81,
+      "duration": 4
+    },
+    {
+      "name": "one_timer",
+      "frames": 45,
+      "duration": 2.2
+    },
+    {
+      "name": "off_blade",
+      "frames": 37,
+      "duration": 1.8
+    },
+    {
+      "name": "slap_shot",
+      "frames": 71,
+      "duration": 3.5
+    },
+    {
+      "name": "recover",
+      "frames": 49,
+      "duration": 2.4
+    }
+  ],
+  "joint_names": [
+    "LeftHip",
+    "LeftKnee",
+    "LeftAnkle",
+    "RightHip",
+    "RightKnee",
+    "RightAnkle",
+    "LeftShoulder",
+    "LeftElbow",
+    "LeftWrist",
+    "RightShoulder",
+    "RightElbow",
+    "RightWrist",
+    "Pelvis",
+    "Chest",
+    "Neck",
+    "Head"
+  ],
+  "parents": [
+    12,
+    0,
+    1,
+    12,
+    3,
+    4,
+    13,
+    6,
+    7,
+    13,
+    9,
+    10,
+    -1,
+    12,
+    13,
+    14
+  ],
+  "axes": "Y up, Z forward, X left",
+  "formats": [
+    "GLB 2.0 skinned mesh + node transforms",
+    "JSON local transforms"
+  ],
+  "limitations": [
+    "Procedural concepts, not motion capture.",
+    "No fingers, glove shells, goalie glove or user model collisions.",
+    "Retargeting to the actual character remains in Codex.",
+    "Animations use translation and rotation tracks, not rotation-only Humanoid tracks."
+  ],
+  "max_fk_error_m": 8.989550626504553e-16,
+  "elbow_internal_angles_deg": [
+    33.65879389551753,
+    149.87665340295786
+  ],
+  "skin_vertex_count": 600,
+  "glb_bytes": 412888,
+  "binary_decode_max_joint_error_m": 1.280770356070168e-07,
+  "official_gltf_validator": {
+    "errors": 0,
+    "warnings": 0
+  }
+}

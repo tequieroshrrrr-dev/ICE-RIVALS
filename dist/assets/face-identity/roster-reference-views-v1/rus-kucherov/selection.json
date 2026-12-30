@@ -1,0 +1,35 @@
+{
+  "playerId": "rus-kucherov",
+  "photos": [
+    {
+      "view": "front",
+      "file": "front.png",
+      "kind": "photograph",
+      "source": "Official NHL portrait, NHL id 8476453",
+      "sourceSHA256": "bbbcbf287aeef5717fd84e8a1ace2dd163effa81733e68a00e0feb66b5f8aa78",
+      "yawDegrees": 0.9
+    },
+    {
+      "view": "quarterRight",
+      "file": "candidate-6.jpg",
+      "kind": "photograph",
+      "source": "https://thehockeynews.com/nhl/tampa-bay-lightning/latest-news/nikita-kucherov-postgame-interview-vs-penguins",
+      "scalpOccluded": true,
+      "sourceSHA256": "0cc5dd116dbe8c5427981ccd99103a5be6e4fa0c517edced5a6054090e000985",
+      "yawDegrees": 24.1
+    },
+    {
+      "view": "quarterLeft",
+      "file": "candidate-10.jpg",
+      "kind": "photograph",
+      "source": "https://www.nhl.com/nhl-network/topic/nhln-latest-video/top-50-players-nikita-kucherov-6405742032112",
+      "scalpOccluded": true,
+      "sourceSHA256": "3476e0612f0fd154420c89df05396debaafcdfcffe9badd341c42e0daaf04560",
+      "yawDegrees": -32.0
+    }
+  ],
+  "warnings": [
+    "На части реальных снимков шлем/кепка скрывают лоб и волосы; это ограничение точности."
+  ],
+  "likenessApproved": false
+}

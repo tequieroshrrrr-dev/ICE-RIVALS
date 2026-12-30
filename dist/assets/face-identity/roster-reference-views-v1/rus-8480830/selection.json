@@ -1,0 +1,69 @@
+{
+  "playerId": "rus-8480830",
+  "photos": [
+    {
+      "view": "front",
+      "file": "front.png",
+      "kind": "photograph",
+      "source": "Official NHL portrait, NHL id 8480830",
+      "sourceSHA256": "413bb8daa7e1b109bfaf7ea3f478147e591ce6b9f6b424dbc9fc4cfb49ad3391",
+      "yawDegrees": 0.5
+    },
+    {
+      "view": "quarterLeft",
+      "file": "candidate-10.jpg",
+      "kind": "photograph",
+      "source": "https://www.nhl.com/hurricanes/video/postgame-quotes-andrei-svechnikov-6386995593112",
+      "scalpOccluded": true,
+      "sourceSHA256": "ad49ff3fea254d4b75691b9c48b43644ab804f3c46e168f22db80a1d557d6324",
+      "yawDegrees": -39.5
+    },
+    {
+      "view": "quarterRight",
+      "file": "generated-turnaround-v1.webp",
+      "kind": "generated",
+      "roi": [
+        0.5,
+        0,
+        0.5,
+        0.5
+      ],
+      "source": "Built-in image generation, official frontal portrait as identity reference",
+      "sourceSHA256": "e5b777a5efa49d80ce29d975e4170ab3dce6c1f1e3d50f567f6db7eb20061c3f",
+      "yawDegrees": 27.5
+    },
+    {
+      "view": "left",
+      "file": "generated-turnaround-v1.webp",
+      "kind": "generated",
+      "roi": [
+        0,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "source": "Built-in image generation, official frontal portrait as identity reference",
+      "sourceSHA256": "e5b777a5efa49d80ce29d975e4170ab3dce6c1f1e3d50f567f6db7eb20061c3f",
+      "yawDegrees": -50.2
+    },
+    {
+      "view": "right",
+      "file": "generated-turnaround-v1.webp",
+      "kind": "generated",
+      "roi": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "source": "Built-in image generation, official frontal portrait as identity reference",
+      "sourceSHA256": "e5b777a5efa49d80ce29d975e4170ab3dce6c1f1e3d50f567f6db7eb20061c3f",
+      "yawDegrees": 52.2
+    }
+  ],
+  "warnings": [
+    "На части реальных снимков шлем/кепка скрывают лоб и волосы; это ограничение точности.",
+    "Сгенерированные ракурсы — художественные оценки; не реальные фотографии и не измерения головы."
+  ],
+  "likenessApproved": false
+}

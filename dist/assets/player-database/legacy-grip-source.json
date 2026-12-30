@@ -1,0 +1,161 @@
+{
+  "version": 1,
+  "facts": [
+    {
+      "nhlId": 8466138,
+      "shootsCatches": "L",
+      "source": "https://api-web.nhle.com/v1/player/8466138/landing",
+      "checkedAt": "2026-10-25T18:07:58.0463780Z"
+    },
+    {
+      "nhlId": 8467496,
+      "shootsCatches": "L",
+      "source": "https://api-web.nhle.com/v1/player/8467496/landing",
+      "checkedAt": "2026-10-25T18:07:54.9926880Z"
+    },
+    {
+      "nhlId": 8467514,
+      "shootsCatches": "L",
+      "source": "https://api-web.nhle.com/v1/player/8467514/landing",
+      "checkedAt": "2026-10-25T18:07:54.0764382Z"
+    },
+    {
+      "nhlId": 8470151,
+      "shootsCatches": "L",
+      "source": "https://api-web.nhle.com/v1/player/8470151/landing",
+      "checkedAt": "2026-10-25T18:07:57.9056609Z"
+    },
+    {
+      "nhlId": 8470612,
+      "shootsCatches": "R",
+      "source": "https://api-web.nhle.com/v1/player/8470612/landing",
+      "checkedAt": "2026-10-25T18:07:56.8992811Z"
+    },
+    {
+      "nhlId": 8470638,
+      "shootsCatches": "R",
+      "source": "https://api-web.nhle.com/v1/player/8470638/landing",
+      "checkedAt": "2026-10-25T18:07:56.1717425Z"
+    },
+    {
+      "nhlId": 8470642,
+      "shootsCatches": "R",
+      "source": "https://api-web.nhle.com/v1/player/8470642/landing",
+      "checkedAt": "2026-10-25T18:07:56.8199012Z"
+    },
+    {
+      "nhlId": 8470645,
+      "shootsCatches": "L",
+      "source": "https://api-web.nhle.com/v1/player/8470645/landing",
+      "checkedAt": "2026-10-25T18:07:58.7636825Z"
+    },
+    {
+      "nhlId": 8471296,
+      "shootsCatches": "L",
+      "source": "https://api-web.nhle.com/v1/player/8471296/landing",
+      "checkedAt": "2026-10-25T18:07:55.9554818Z"
+    },
+    {
+      "nhlId": 8471679,
+      "shootsCatches": "L",
+      "source": "https://api-web.nhle.com/v1/player/8471679/landing",
+      "checkedAt": "2026-10-25T18:07:56.8885194Z"
+    },
+    {
+      "nhlId": 8471709,
+      "shootsCatches": "L",
+      "source": "https://api-web.nhle.com/v1/player/8471709/landing",
+      "checkedAt": "2026-10-25T18:07:58.6866801Z"
+    },
+    {
+      "nhlId": 8473573,
+      "shootsCatches": "L",
+      "source": "https://api-web.nhle.com/v1/player/8473573/landing",
+      "checkedAt": "2026-10-25T18:07:54.9142894Z"
+    },
+    {
+      "nhlId": 8473579,
+      "shootsCatches": "L",
+      "source": "https://api-web.nhle.com/v1/player/8473579/landing",
+      "checkedAt": "2026-10-25T18:07:53.1513090Z"
+    },
+    {
+      "nhlId": 8473604,
+      "shootsCatches": "L",
+      "source": "https://api-web.nhle.com/v1/player/8473604/landing",
+      "checkedAt": "2026-10-25T18:07:57.8065971Z"
+    },
+    {
+      "nhlId": 8474053,
+      "shootsCatches": "L",
+      "source": "https://api-web.nhle.com/v1/player/8474053/landing",
+      "checkedAt": "2026-10-25T18:07:56.9543065Z"
+    },
+    {
+      "nhlId": 8474149,
+      "shootsCatches": "L",
+      "source": "https://api-web.nhle.com/v1/player/8474149/landing",
+      "checkedAt": "2026-10-25T18:07:53.9841032Z"
+    },
+    {
+      "nhlId": 8474162,
+      "shootsCatches": "L",
+      "source": "https://api-web.nhle.com/v1/player/8474162/landing",
+      "checkedAt": "2026-10-25T18:07:58.7261898Z"
+    },
+    {
+      "nhlId": 8474565,
+      "shootsCatches": "R",
+      "source": "https://api-web.nhle.com/v1/player/8474565/landing",
+      "checkedAt": "2026-10-25T18:07:57.8754850Z"
+    },
+    {
+      "nhlId": 8474651,
+      "shootsCatches": "L",
+      "source": "https://api-web.nhle.com/v1/player/8474651/landing",
+      "checkedAt": "2026-10-25T18:07:58.8798251Z"
+    },
+    {
+      "nhlId": 8475744,
+      "shootsCatches": "L",
+      "source": "https://api-web.nhle.com/v1/player/8475744/landing",
+      "checkedAt": "2026-10-25T18:07:53.1844994Z"
+    },
+    {
+      "nhlId": 8475765,
+      "shootsCatches": "L",
+      "source": "https://api-web.nhle.com/v1/player/8475765/landing",
+      "checkedAt": "2026-10-25T18:07:54.9363956Z"
+    },
+    {
+      "nhlId": 8475828,
+      "shootsCatches": "L",
+      "source": "https://api-web.nhle.com/v1/player/8475828/landing",
+      "checkedAt": "2026-10-25T18:07:54.1228363Z"
+    },
+    {
+      "nhlId": 8476289,
+      "shootsCatches": "R",
+      "source": "https://api-web.nhle.com/v1/player/8476289/landing",
+      "checkedAt": "2026-10-25T18:07:56.0384808Z"
+    },
+    {
+      "nhlId": 8476300,
+      "shootsCatches": "L",
+      "source": "https://api-web.nhle.com/v1/player/8476300/landing",
+      "checkedAt": "2026-10-25T18:07:56.1561614Z"
+    },
+    {
+      "nhlId": 8479458,
+      "shootsCatches": "R",
+      "source": "https://api-web.nhle.com/v1/player/8479458/landing",
+      "checkedAt": "2026-10-25T18:07:53.1506287Z"
+    },
+    {
+      "nhlId": 8479650,
+      "shootsCatches": "L",
+      "source": "https://api-web.nhle.com/v1/player/8479650/landing",
+      "checkedAt": "2026-10-25T18:07:54.9271929Z"
+    }
+  ]
+}

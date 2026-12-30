@@ -1,0 +1,713 @@
+{
+  "source": "https://www.youtube.com/watch?v=JOwoXKwhiEs",
+  "title": "Hockey Tutorial: How To Take A Wrist Shot In Hockey For Beginners",
+  "method": "MediaPipe Pose Landmarker; monocular inferred 3D, not calibrated motion capture",
+  "measured": "2D projected landmark features; torso length normalization; 16:9 image aspect correction; 5-frame triangular smoothing",
+  "limitations": "Visibility is detector confidence, not geometric accuracy. Camera is uncalibrated; depth, joint rotations, puck and stick are not measured. Curves are mirrored for this right-handed rig and time-warped to the demonstration. Hand separation changes are deliberately bounded because projected distance is not shaft distance.",
+  "sourceTimes": [
+    139.5,
+    144.25
+  ],
+  "clipPhaseToSourceTime": [
+    [
+      0,
+      139.5
+    ],
+    [
+      0.1,
+      140.5
+    ],
+    [
+      0.27,
+      141.75
+    ],
+    [
+      0.36,
+      142.5
+    ],
+    [
+      0.65,
+      143
+    ],
+    [
+      1,
+      144.25
+    ]
+  ],
+  "correctionLimits": {
+    "hipShiftMetres": 0.085,
+    "rollRadians": 0.16,
+    "twistRadians": 0.12,
+    "lowerGripFraction": [
+      0.211,
+      0.245
+    ]
+  },
+  "frames": [
+    {
+      "sourceTime": 139.5,
+      "visibility": 0.9714008023341497,
+      "hipOverAnkles": -0.02687227977241535,
+      "torsoTilt": 0.09857679047604002,
+      "shoulderHipRatio": 1.6831417367501373,
+      "wristSeparation": 0.5153199809886834,
+      "wristHeight": -0.08445430138525298
+    },
+    {
+      "sourceTime": 139.625,
+      "visibility": 0.9711474180221558,
+      "hipOverAnkles": 0.009023508984144996,
+      "torsoTilt": 0.17142886517244396,
+      "shoulderHipRatio": 1.6938672425539438,
+      "wristSeparation": 0.47794153319897476,
+      "wristHeight": -0.11453319803032701
+    },
+    {
+      "sourceTime": 139.75,
+      "visibility": 0.9691757758458456,
+      "hipOverAnkles": 0.06569489351599567,
+      "torsoTilt": 0.24239622070390046,
+      "shoulderHipRatio": 1.726618198145302,
+      "wristSeparation": 0.5129441131254303,
+      "wristHeight": -0.12161743888027444
+    },
+    {
+      "sourceTime": 139.875,
+      "visibility": 0.9700117309888204,
+      "hipOverAnkles": 0.1395002005041175,
+      "torsoTilt": 0.27626767787204976,
+      "shoulderHipRatio": 1.6426782835613374,
+      "wristSeparation": 0.7684432116280905,
+      "wristHeight": -0.1446133420872645
+    },
+    {
+      "sourceTime": 140,
+      "visibility": 0.9721393088499705,
+      "hipOverAnkles": 0.18366784702792655,
+      "torsoTilt": 0.3268505063407187,
+      "shoulderHipRatio": 1.5767124523605818,
+      "wristSeparation": 0.9566149478670777,
+      "wristHeight": 0.0619708498497208
+    },
+    {
+      "sourceTime": 140.125,
+      "visibility": 0.9731403738260269,
+      "hipOverAnkles": 0.20538095904371756,
+      "torsoTilt": 0.42037552885511087,
+      "shoulderHipRatio": 1.5374412824783306,
+      "wristSeparation": 1.0811618264738356,
+      "wristHeight": 0.17742797369550348
+    },
+    {
+      "sourceTime": 140.25,
+      "visibility": 0.9733316252628962,
+      "hipOverAnkles": 0.23754670193579808,
+      "torsoTilt": 0.5404968098887092,
+      "shoulderHipRatio": 1.5407365577686756,
+      "wristSeparation": 1.0840890741216431,
+      "wristHeight": 0.334871558245334
+    },
+    {
+      "sourceTime": 140.375,
+      "visibility": 0.9712885022163391,
+      "hipOverAnkles": 0.2881155753078126,
+      "torsoTilt": 0.6400585433099858,
+      "shoulderHipRatio": 1.5145122243903457,
+      "wristSeparation": 1.1813316284384094,
+      "wristHeight": 0.5693806157326018
+    },
+    {
+      "sourceTime": 140.5,
+      "visibility": 0.9692904849847158,
+      "hipOverAnkles": 0.3071951142636002,
+      "torsoTilt": 0.7005827900754598,
+      "shoulderHipRatio": 1.516082343830152,
+      "wristSeparation": 1.1152312391823014,
+      "wristHeight": 0.6810663308093952
+    },
+    {
+      "sourceTime": 140.625,
+      "visibility": 0.9678550610939661,
+      "hipOverAnkles": 0.2989043761759484,
+      "torsoTilt": 0.7359234339301204,
+      "shoulderHipRatio": 1.532677743297877,
+      "wristSeparation": 1.0909333749339831,
+      "wristHeight": 0.6972173445035413
+    },
+    {
+      "sourceTime": 140.75,
+      "visibility": 0.9676687121391296,
+      "hipOverAnkles": 0.3076469383908543,
+      "torsoTilt": 0.7311552910557234,
+      "shoulderHipRatio": 1.5171164213489159,
+      "wristSeparation": 1.0389927179136411,
+      "wristHeight": 0.712786299581798
+    },
+    {
+      "sourceTime": 140.875,
+      "visibility": 0.9677427212397257,
+      "hipOverAnkles": 0.304954374840282,
+      "torsoTilt": 0.726228267211421,
+      "shoulderHipRatio": 1.527647914000377,
+      "wristSeparation": 1.0176181594377012,
+      "wristHeight": 0.7051722727266251
+    },
+    {
+      "sourceTime": 141,
+      "visibility": 0.9684822758038839,
+      "hipOverAnkles": 0.2901444035610562,
+      "torsoTilt": 0.7076186532617287,
+      "shoulderHipRatio": 1.5374929312464491,
+      "wristSeparation": 0.9994267245930605,
+      "wristHeight": 0.6811780602451251
+    },
+    {
+      "sourceTime": 141.125,
+      "visibility": 0.9690610120693842,
+      "hipOverAnkles": 0.28778177285594236,
+      "torsoTilt": 0.6953718215897875,
+      "shoulderHipRatio": 1.602103281833575,
+      "wristSeparation": 1.1317048820489215,
+      "wristHeight": 0.6090494234055844
+    },
+    {
+      "sourceTime": 141.25,
+      "visibility": 0.9687206695477167,
+      "hipOverAnkles": 0.2524094977383616,
+      "torsoTilt": 0.6556494140952238,
+      "shoulderHipRatio": 1.6291859763999361,
+      "wristSeparation": 1.1594715776037965,
+      "wristHeight": 0.5775970795469202
+    },
+    {
+      "sourceTime": 141.375,
+      "visibility": 0.9675033837556839,
+      "hipOverAnkles": 0.21319720546009566,
+      "torsoTilt": 0.5848726660418708,
+      "shoulderHipRatio": 1.6342000659952085,
+      "wristSeparation": 1.313100569945682,
+      "wristHeight": 0.5514972731705297
+    },
+    {
+      "sourceTime": 141.5,
+      "visibility": 0.9668126255273819,
+      "hipOverAnkles": 0.1610929492654759,
+      "torsoTilt": 0.46300401404230396,
+      "shoulderHipRatio": 1.6460948786783207,
+      "wristSeparation": 1.2913306235178728,
+      "wristHeight": 0.5643717228779449
+    },
+    {
+      "sourceTime": 141.625,
+      "visibility": 0.9618163257837296,
+      "hipOverAnkles": 0.11580137433446543,
+      "torsoTilt": 0.304864983647129,
+      "shoulderHipRatio": 1.701337692580137,
+      "wristSeparation": 1.4411996921481105,
+      "wristHeight": 0.5732002655138995
+    },
+    {
+      "sourceTime": 141.75,
+      "visibility": 0.9617041001717249,
+      "hipOverAnkles": 0.008901131797957158,
+      "torsoTilt": 0.15477937816626738,
+      "shoulderHipRatio": 1.7499995044745944,
+      "wristSeparation": 1.5183681756838099,
+      "wristHeight": 0.5725553589162145
+    },
+    {
+      "sourceTime": 141.875,
+      "visibility": 0.9636679937442144,
+      "hipOverAnkles": -0.15663698794167594,
+      "torsoTilt": 0.021010062049544493,
+      "shoulderHipRatio": 1.7096782578745915,
+      "wristSeparation": 1.2555746409451327,
+      "wristHeight": 0.3940570627187618
+    },
+    {
+      "sourceTime": 142,
+      "visibility": 0.9637592931588491,
+      "hipOverAnkles": -0.24634356913582953,
+      "torsoTilt": -0.11335761242434828,
+      "shoulderHipRatio": 1.718799782596473,
+      "wristSeparation": 0.9902308259661049,
+      "wristHeight": 0.1533852355651471
+    },
+    {
+      "sourceTime": 142.125,
+      "visibility": 0.962727427482605,
+      "hipOverAnkles": -0.34120901504760276,
+      "torsoTilt": -0.21871528133578522,
+      "shoulderHipRatio": 1.7658422684402972,
+      "wristSeparation": 0.8362118941486288,
+      "wristHeight": 0.021614352128867795
+    },
+    {
+      "sourceTime": 142.25,
+      "visibility": 0.9631606688102087,
+      "hipOverAnkles": -0.3744183936703589,
+      "torsoTilt": -0.36217412508558966,
+      "shoulderHipRatio": 1.677003046894056,
+      "wristSeparation": 0.6082279475765066,
+      "wristHeight": -0.013545088171208699
+    },
+    {
+      "sourceTime": 142.375,
+      "visibility": 0.9628180116415024,
+      "hipOverAnkles": -0.4700435008575909,
+      "torsoTilt": -0.5128743596325145,
+      "shoulderHipRatio": 1.538003702709585,
+      "wristSeparation": 0.6170871202079523,
+      "wristHeight": 0.1538145747621762
+    },
+    {
+      "sourceTime": 142.5,
+      "visibility": 0.9584930092096329,
+      "hipOverAnkles": -0.49654558711370167,
+      "torsoTilt": -0.6601501251537157,
+      "shoulderHipRatio": 1.3789554786965037,
+      "wristSeparation": 0.45363142601010326,
+      "wristHeight": 0.14930053561424947
+    },
+    {
+      "sourceTime": 142.625,
+      "visibility": 0.948829174041748,
+      "hipOverAnkles": -0.43230834603807544,
+      "torsoTilt": -0.7323305108794563,
+      "shoulderHipRatio": 0.757765350045274,
+      "wristSeparation": 0.5285827597122306,
+      "wristHeight": 0.01461826827984909
+    },
+    {
+      "sourceTime": 142.75,
+      "visibility": 0.9441491315762202,
+      "hipOverAnkles": -0.3888873485410598,
+      "torsoTilt": -0.7250967865382729,
+      "shoulderHipRatio": 0.9278321621012519,
+      "wristSeparation": 0.12154215710032616,
+      "wristHeight": -0.18981231017656827
+    },
+    {
+      "sourceTime": 142.875,
+      "visibility": 0.9470731914043427,
+      "hipOverAnkles": -0.3736783629197891,
+      "torsoTilt": -0.7048206614780396,
+      "shoulderHipRatio": 1.1485572297101312,
+      "wristSeparation": 0.31806444970266456,
+      "wristHeight": -0.7127864121781475
+    },
+    {
+      "sourceTime": 143,
+      "visibility": 0.9489212979873022,
+      "hipOverAnkles": -0.3502760891174322,
+      "torsoTilt": -0.6349327240844592,
+      "shoulderHipRatio": 1.2680540083155274,
+      "wristSeparation": 0.46529015128931644,
+      "wristHeight": -0.9323418861321586
+    },
+    {
+      "sourceTime": 143.125,
+      "visibility": 0.9505083560943604,
+      "hipOverAnkles": -0.3174708465910553,
+      "torsoTilt": -0.5736712979945945,
+      "shoulderHipRatio": 1.11167533551468,
+      "wristSeparation": 0.24330028675239937,
+      "wristHeight": -0.9295568309012568
+    },
+    {
+      "sourceTime": 143.25,
+      "visibility": 0.9506186793247858,
+      "hipOverAnkles": -0.3560928684521858,
+      "torsoTilt": -0.5832447147135248,
+      "shoulderHipRatio": 0.8375738367139711,
+      "wristSeparation": 0.15373142361431508,
+      "wristHeight": -0.8232867656895473
+    },
+    {
+      "sourceTime": 143.375,
+      "visibility": 0.9471426407496134,
+      "hipOverAnkles": -0.37058397253091147,
+      "torsoTilt": -0.5950226181093331,
+      "shoulderHipRatio": 0.7583538880114755,
+      "wristSeparation": 0.07536743384601112,
+      "wristHeight": -0.5474759837046064
+    },
+    {
+      "sourceTime": 143.5,
+      "visibility": 0.9414589454730352,
+      "hipOverAnkles": -0.36327169564127787,
+      "torsoTilt": -0.6103854540706843,
+      "shoulderHipRatio": 0.5602741364809606,
+      "wristSeparation": 0.0833844896707604,
+      "wristHeight": -0.32682908214559664
+    },
+    {
+      "sourceTime": 143.625,
+      "visibility": 0.9329133530457815,
+      "hipOverAnkles": -0.36819711204867095,
+      "torsoTilt": -0.6175020411517549,
+      "shoulderHipRatio": 0.4851785244133409,
+      "wristSeparation": 0.022537689822656106,
+      "wristHeight": 0.0021932949720240907
+    },
+    {
+      "sourceTime": 143.75,
+      "visibility": 0.9225124617417654,
+      "hipOverAnkles": -0.3560393989917745,
+      "torsoTilt": -0.6616487071708137,
+      "shoulderHipRatio": 0.473319577339453,
+      "wristSeparation": 0.2350911258846706,
+      "wristHeight": 0.1389684186324134
+    },
+    {
+      "sourceTime": 143.875,
+      "visibility": 0.9115981310606003,
+      "hipOverAnkles": -0.3091768980898616,
+      "torsoTilt": -0.6760885053554342,
+      "shoulderHipRatio": 0.7090534525775625,
+      "wristSeparation": 0.12890129004574255,
+      "wristHeight": 0.06619604967447279
+    },
+    {
+      "sourceTime": 144,
+      "visibility": 0.9046193112929662,
+      "hipOverAnkles": -0.29278298170360084,
+      "torsoTilt": -0.6515529960112814,
+      "shoulderHipRatio": 1.0477149678573932,
+      "wristSeparation": 0.452449974152845,
+      "wristHeight": 0.00437166747042321
+    },
+    {
+      "sourceTime": 144.125,
+      "visibility": 0.901947076121966,
+      "hipOverAnkles": -0.2393792211087734,
+      "torsoTilt": -0.601319213879832,
+      "shoulderHipRatio": 1.1912141011918578,
+      "wristSeparation": 0.5102591718499779,
+      "wristHeight": -0.012764320166154428
+    },
+    {
+      "sourceTime": 144.25,
+      "visibility": 0.8884817510843277,
+      "hipOverAnkles": -0.10005115801766917,
+      "torsoTilt": -0.5126705059261744,
+      "shoulderHipRatio": 1.3204635381569603,
+      "wristSeparation": 0.4734428802977559,
+      "wristHeight": -0.14622365346791824
+    }
+  ],
+  "smoothed": [
+    {
+      "sourceTime": 139.5,
+      "hipOverAnkles": 0.0005208,
+      "torsoTilt": 0.1468307,
+      "shoulderHipRatio": 1.693963,
+      "wristSeparation": 0.5024645,
+      "wristHeight": -0.1006745
+    },
+    {
+      "sourceTime": 139.625,
+      "hipOverAnkles": 0.030527,
+      "torsoTilt": 0.1840625,
+      "shoulderHipRatio": 1.692975,
+      "wristSeparation": 0.5323495,
+      "wristHeight": -0.1125446
+    },
+    {
+      "sourceTime": 139.75,
+      "hipOverAnkles": 0.0723253,
+      "torsoTilt": 0.2275566,
+      "shoulderHipRatio": 1.6792,
+      "wristSeparation": 0.6115041,
+      "wristHeight": -0.1006254
+    },
+    {
+      "sourceTime": 139.875,
+      "hipOverAnkles": 0.1257367,
+      "torsoTilt": 0.2843445,
+      "shoulderHipRatio": 1.6406672,
+      "wristSeparation": 0.7559501,
+      "wristHeight": -0.0544709
+    },
+    {
+      "sourceTime": 140,
+      "hipOverAnkles": 0.1715564,
+      "torsoTilt": 0.3507479,
+      "shoulderHipRatio": 1.5953035,
+      "wristSeparation": 0.9073431,
+      "wristHeight": 0.051644
+    },
+    {
+      "sourceTime": 140.125,
+      "hipOverAnkles": 0.2095764,
+      "torsoTilt": 0.434683,
+      "shoulderHipRatio": 1.5560458,
+      "wristSeparation": 1.0305187,
+      "wristHeight": 0.1945262
+    },
+    {
+      "sourceTime": 140.25,
+      "hipOverAnkles": 0.2433885,
+      "torsoTilt": 0.5299769,
+      "shoulderHipRatio": 1.5354346,
+      "wristSeparation": 1.0943445,
+      "wristHeight": 0.360141
+    },
+    {
+      "sourceTime": 140.375,
+      "hipOverAnkles": 0.273124,
+      "torsoTilt": 0.617626,
+      "shoulderHipRatio": 1.5252548,
+      "wristSeparation": 1.123859,
+      "wristHeight": 0.5127403
+    },
+    {
+      "sourceTime": 140.5,
+      "hipOverAnkles": 0.2934243,
+      "torsoTilt": 0.680596,
+      "shoulderHipRatio": 1.5222755,
+      "wristSeparation": 1.1125895,
+      "wristHeight": 0.6248948
+    },
+    {
+      "sourceTime": 140.625,
+      "hipOverAnkles": 0.302163,
+      "torsoTilt": 0.7152815,
+      "shoulderHipRatio": 1.5229545,
+      "wristSeparation": 1.0866886,
+      "wristHeight": 0.6837678
+    },
+    {
+      "sourceTime": 140.75,
+      "hipOverAnkles": 0.3031109,
+      "torsoTilt": 0.7251079,
+      "shoulderHipRatio": 1.525064,
+      "wristSeparation": 1.0498599,
+      "wristHeight": 0.7005981
+    },
+    {
+      "sourceTime": 140.875,
+      "hipOverAnkles": 0.2996813,
+      "torsoTilt": 0.7208364,
+      "shoulderHipRatio": 1.5363271,
+      "wristSeparation": 1.039148,
+      "wristHeight": 0.689968
+    },
+    {
+      "sourceTime": 141,
+      "hipOverAnkles": 0.2906624,
+      "torsoTilt": 0.7058734,
+      "shoulderHipRatio": 1.5575871,
+      "wristSeparation": 1.0550434,
+      "wristHeight": 0.6624846
+    },
+    {
+      "sourceTime": 141.125,
+      "hipOverAnkles": 0.2740672,
+      "torsoTilt": 0.6804169,
+      "shoulderHipRatio": 1.5890573,
+      "wristSeparation": 1.1159589,
+      "wristHeight": 0.6223742
+    },
+    {
+      "sourceTime": 141.25,
+      "hipOverAnkles": 0.2456026,
+      "torsoTilt": 0.6331178,
+      "shoulderHipRatio": 1.6159725,
+      "wristSeparation": 1.1843092,
+      "wristHeight": 0.588826
+    },
+    {
+      "sourceTime": 141.375,
+      "hipOverAnkles": 0.2077977,
+      "torsoTilt": 0.5546846,
+      "shoulderHipRatio": 1.6396225,
+      "wristSeparation": 1.2682012,
+      "wristHeight": 0.5689643
+    },
+    {
+      "sourceTime": 141.5,
+      "hipOverAnkles": 0.155843,
+      "torsoTilt": 0.4421018,
+      "shoulderHipRatio": 1.665394,
+      "wristSeparation": 1.340048,
+      "wristHeight": 0.5658514
+    },
+    {
+      "sourceTime": 141.625,
+      "hipOverAnkles": 0.0826614,
+      "torsoTilt": 0.3062272,
+      "shoulderHipRatio": 1.6933422,
+      "wristSeparation": 1.3901858,
+      "wristHeight": 0.5487788
+    },
+    {
+      "sourceTime": 141.75,
+      "hipOverAnkles": -0.0155798,
+      "torsoTilt": 0.1628594,
+      "shoulderHipRatio": 1.7152139,
+      "wristSeparation": 1.3589127,
+      "wristHeight": 0.4855486
+    },
+    {
+      "sourceTime": 141.875,
+      "hipOverAnkles": -0.1300226,
+      "torsoTilt": 0.0257804,
+      "shoulderHipRatio": 1.7259793,
+      "wristSeparation": 1.2290371,
+      "wristHeight": 0.358763
+    },
+    {
+      "sourceTime": 142,
+      "hipOverAnkles": -0.23336,
+      "torsoTilt": -0.1047642,
+      "shoulderHipRatio": 1.7260492,
+      "wristSeparation": 1.0312069,
+      "wristHeight": 0.2056121
+    },
+    {
+      "sourceTime": 142.125,
+      "hipOverAnkles": -0.3213146,
+      "torsoTilt": -0.2332304,
+      "shoulderHipRatio": 1.7040905,
+      "wristSeparation": 0.8420239,
+      "wristHeight": 0.099155
+    },
+    {
+      "sourceTime": 142.25,
+      "hipOverAnkles": -0.3876277,
+      "torsoTilt": -0.3692455,
+      "shoulderHipRatio": 1.637384,
+      "wristSeparation": 0.6861271,
+      "wristHeight": 0.0681009
+    },
+    {
+      "sourceTime": 142.375,
+      "hipOverAnkles": -0.4361751,
+      "torsoTilt": -0.503813,
+      "shoulderHipRatio": 1.4721706,
+      "wristSeparation": 0.5933083,
+      "wristHeight": 0.0854652
+    },
+    {
+      "sourceTime": 142.5,
+      "hipOverAnkles": -0.4508496,
+      "torsoTilt": -0.6175701,
+      "shoulderHipRatio": 1.2592489,
+      "wristSeparation": 0.4868893,
+      "wristHeight": 0.0646011
+    },
+    {
+      "sourceTime": 142.625,
+      "hipOverAnkles": -0.4346125,
+      "torsoTilt": -0.6872423,
+      "shoulderHipRatio": 1.0637147,
+      "wristSeparation": 0.4079163,
+      "wristHeight": -0.0662378
+    },
+    {
+      "sourceTime": 142.75,
+      "hipOverAnkles": -0.4028286,
+      "torsoTilt": -0.704964,
+      "shoulderHipRatio": 1.0270168,
+      "wristSeparation": 0.3307603,
+      "wristHeight": -0.3054238
+    },
+    {
+      "sourceTime": 142.875,
+      "hipOverAnkles": -0.3721268,
+      "torsoTilt": -0.6822803,
+      "shoulderHipRatio": 1.0785427,
+      "wristSeparation": 0.3221934,
+      "wristHeight": -0.5886229
+    },
+    {
+      "sourceTime": 143,
+      "hipOverAnkles": -0.353123,
+      "torsoTilt": -0.6411248,
+      "shoulderHipRatio": 1.1211148,
+      "wristSeparation": 0.3104304,
+      "wristHeight": -0.7883124
+    },
+    {
+      "sourceTime": 143.125,
+      "hipOverAnkles": -0.3454903,
+      "torsoTilt": -0.6063569,
+      "shoulderHipRatio": 1.0503548,
+      "wristSeparation": 0.2623751,
+      "wristHeight": -0.8400211
+    },
+    {
+      "sourceTime": 143.25,
+      "hipOverAnkles": -0.3508818,
+      "torsoTilt": -0.5924934,
+      "shoulderHipRatio": 0.8979009,
+      "wristSeparation": 0.1830227,
+      "wristHeight": -0.7425663
+    },
+    {
+      "sourceTime": 143.375,
+      "hipOverAnkles": -0.3595721,
+      "torsoTilt": -0.5959446,
+      "shoulderHipRatio": 0.7408457,
+      "wristSeparation": 0.1073525,
+      "wristHeight": -0.5411137
+    },
+    {
+      "sourceTime": 143.5,
+      "hipOverAnkles": -0.3643899,
+      "torsoTilt": -0.6112332,
+      "shoulderHipRatio": 0.6087534,
+      "wristSeparation": 0.092754,
+      "wristHeight": -0.3061523
+    },
+    {
+      "sourceTime": 143.625,
+      "hipOverAnkles": -0.3581083,
+      "torsoTilt": -0.6297428,
+      "shoulderHipRatio": 0.5544589,
+      "wristSeparation": 0.1009814,
+      "wristHeight": -0.0944913
+    },
+    {
+      "sourceTime": 143.75,
+      "hipOverAnkles": -0.3421023,
+      "torsoTilt": -0.6482295,
+      "shoulderHipRatio": 0.6018235,
+      "wristSeparation": 0.171554,
+      "wristHeight": 0.0256918
+    },
+    {
+      "sourceTime": 143.875,
+      "hipOverAnkles": -0.3147502,
+      "torsoTilt": -0.65261,
+      "shoulderHipRatio": 0.7606247,
+      "wristSeparation": 0.2549537,
+      "wristHeight": 0.0527441
+    },
+    {
+      "sourceTime": 144,
+      "hipOverAnkles": -0.2701724,
+      "torsoTilt": -0.6315326,
+      "shoulderHipRatio": 0.9708292,
+      "wristSeparation": 0.3715783,
+      "wristHeight": 0.0125248
+    },
+    {
+      "sourceTime": 144.125,
+      "hipOverAnkles": -0.2266229,
+      "torsoTilt": -0.6010616,
+      "shoulderHipRatio": 1.1273816,
+      "wristSeparation": 0.4389331,
+      "wristHeight": -0.0319751
+    },
+    {
+      "sourceTime": 144.25,
+      "hipOverAnkles": -0.1786158,
+      "torsoTilt": -0.5653672,
+      "shoulderHipRatio": 1.2319223,
+      "wristSeparation": 0.4822162,
+      "wristHeight": -0.076638
+    }
+  ]
+}

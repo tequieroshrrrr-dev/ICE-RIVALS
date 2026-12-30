@@ -1,0 +1,49 @@
+{
+  "playerId": "rus-8484387",
+  "photos": [
+    {
+      "view": "front",
+      "file": "front.png",
+      "kind": "photograph",
+      "source": "Official NHL portrait, NHL id 8484387",
+      "sourceSHA256": "004e4e07ae2ad3af48b17c0b0a02d7fe15f6587913e2f073124968b37ac7512e",
+      "yawDegrees": -1.2
+    },
+    {
+      "view": "left",
+      "file": "candidate-101.jpg",
+      "kind": "photograph",
+      "source": "https://www.nhl.com/flyers/video/10-24-phi-vs-ana-postgame-matvei-michkov-6407350859112",
+      "scalpOccluded": true,
+      "roi": [
+        0.4,
+        0,
+        0.6,
+        1
+      ],
+      "roiPurpose": "subject-isolation",
+      "sourceSHA256": "b472d0a1a8f23f99c977af41cabbff0dde9f8957a585592e055599dc76061d7f",
+      "yawDegrees": -39.7
+    },
+    {
+      "view": "quarterLeft",
+      "file": "candidate-103.jpg",
+      "kind": "photograph",
+      "source": "https://www.nhl.com/flyers/video/10-17-phi-vs-ott-postgame-matvei-michkov-6407036719112",
+      "scalpOccluded": true,
+      "roi": [
+        0.36,
+        0,
+        0.64,
+        1
+      ],
+      "roiPurpose": "subject-isolation",
+      "sourceSHA256": "d504eadda0fab24d59a44a460deb2b2cc4b700670690ad1c9ff5ef49bf94c7ff",
+      "yawDegrees": -21.9
+    }
+  ],
+  "warnings": [
+    "Два разных реальных поворота слева; правый профиль и затылок не подтверждены. Генерация для этого игрока была отклонена инструментом."
+  ],
+  "likenessApproved": false
+}

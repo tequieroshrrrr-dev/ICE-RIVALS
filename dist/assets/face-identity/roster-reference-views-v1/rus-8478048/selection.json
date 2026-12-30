@@ -1,0 +1,69 @@
+{
+  "playerId": "rus-8478048",
+  "photos": [
+    {
+      "view": "front",
+      "file": "front.png",
+      "kind": "photograph",
+      "source": "Official NHL portrait, NHL id 8478048",
+      "sourceSHA256": "102fcef7b08191e9e1b94258db6a3543dad40499a1859372d2d516b412eb9257",
+      "yawDegrees": 2.8
+    },
+    {
+      "view": "quarterRight",
+      "file": "candidate-3.webp",
+      "kind": "photograph",
+      "source": "https://bolavip.com/en/nhl/ny-rangers-reported-new-team-identity-hinges-on-igor-shesterkins-commitment",
+      "scalpOccluded": true,
+      "sourceSHA256": "79785bbbc2f78fdb614aafd0bcf9a8cb2a0cab83de71b5016e9cc8472027275e",
+      "yawDegrees": 30.2
+    },
+    {
+      "view": "quarterLeft",
+      "file": "generated-turnaround-v1.webp",
+      "kind": "generated",
+      "roi": [
+        0,
+        0,
+        0.5,
+        0.5
+      ],
+      "source": "Built-in image generation, official frontal portrait as identity reference",
+      "sourceSHA256": "538782db29bb642416127e15e8b67a4f034a48f3beb036ffc2f491705e1880b1",
+      "yawDegrees": -24.9
+    },
+    {
+      "view": "left",
+      "file": "generated-turnaround-v1.webp",
+      "kind": "generated",
+      "roi": [
+        0,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "source": "Built-in image generation, official frontal portrait as identity reference",
+      "sourceSHA256": "538782db29bb642416127e15e8b67a4f034a48f3beb036ffc2f491705e1880b1",
+      "yawDegrees": -46.6
+    },
+    {
+      "view": "right",
+      "file": "generated-turnaround-v1.webp",
+      "kind": "generated",
+      "roi": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "source": "Built-in image generation, official frontal portrait as identity reference",
+      "sourceSHA256": "538782db29bb642416127e15e8b67a4f034a48f3beb036ffc2f491705e1880b1",
+      "yawDegrees": 50.2
+    }
+  ],
+  "warnings": [
+    "На части реальных снимков шлем/кепка скрывают лоб и волосы; это ограничение точности.",
+    "Сгенерированные ракурсы — художественные оценки; не реальные фотографии и не измерения головы."
+  ],
+  "likenessApproved": false
+}

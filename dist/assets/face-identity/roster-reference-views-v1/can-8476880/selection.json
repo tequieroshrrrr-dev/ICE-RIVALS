@@ -1,0 +1,69 @@
+{
+  "playerId": "can-8476880",
+  "photos": [
+    {
+      "view": "front",
+      "file": "front.png",
+      "kind": "photograph",
+      "source": "Official NHL portrait, NHL id 8476880",
+      "sourceSHA256": "398d432af661d2f9679b72e9828b0112dad4b5d5d7a743be828f31705af58cb1",
+      "yawDegrees": 1.5
+    },
+    {
+      "view": "quarterRight",
+      "file": "candidate-12.jpg",
+      "kind": "photograph",
+      "source": "https://www.nhl.com/capitals/video/tom-wilson-postgame-6388418718112",
+      "scalpOccluded": true,
+      "sourceSHA256": "af448afb9106c2dcd74495fad2f0c3278a7a45f397491bb1a7bfee0e1bea7b79",
+      "yawDegrees": 22.8
+    },
+    {
+      "view": "quarterLeft",
+      "file": "generated-turnaround-v1.webp",
+      "kind": "generated",
+      "roi": [
+        0,
+        0,
+        0.5,
+        0.5
+      ],
+      "source": "Built-in image generation, official frontal portrait as identity reference",
+      "sourceSHA256": "4bc33b52986590f8e0b837a4441c7e2741c83fcbcf479fa25a96584bb368d147",
+      "yawDegrees": -24.1
+    },
+    {
+      "view": "left",
+      "file": "generated-turnaround-v1.webp",
+      "kind": "generated",
+      "roi": [
+        0,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "source": "Built-in image generation, official frontal portrait as identity reference",
+      "sourceSHA256": "4bc33b52986590f8e0b837a4441c7e2741c83fcbcf479fa25a96584bb368d147",
+      "yawDegrees": -55.1
+    },
+    {
+      "view": "right",
+      "file": "generated-turnaround-v1.webp",
+      "kind": "generated",
+      "roi": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "source": "Built-in image generation, official frontal portrait as identity reference",
+      "sourceSHA256": "4bc33b52986590f8e0b837a4441c7e2741c83fcbcf479fa25a96584bb368d147",
+      "yawDegrees": 49.1
+    }
+  ],
+  "warnings": [
+    "На части реальных снимков шлем/кепка скрывают лоб и волосы; это ограничение точности.",
+    "Сгенерированные ракурсы — художественные оценки; не реальные фотографии и не измерения головы."
+  ],
+  "likenessApproved": false
+}

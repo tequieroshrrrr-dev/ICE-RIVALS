@@ -1,0 +1,35 @@
+{
+  "playerId": "can-8480313",
+  "photos": [
+    {
+      "view": "front",
+      "file": "front.png",
+      "kind": "photograph",
+      "source": "Official NHL portrait, NHL id 8480313",
+      "sourceSHA256": "348272ed8c8c4fcf184c157c8d70aa6f7f7ee84f407a14ae08866c89b8edfa9b",
+      "yawDegrees": -2.2
+    },
+    {
+      "view": "quarterRight",
+      "file": "candidate-1.jpg",
+      "kind": "photograph",
+      "source": "https://www.nhl.com/capitals/video/logan-thompson-postgame-6392985460112",
+      "scalpOccluded": true,
+      "sourceSHA256": "34a1d6dd26546304d4ea36ae693578f02dd95b61b78f88f3882d5a41343c2bc1",
+      "yawDegrees": 23.0
+    },
+    {
+      "view": "quarterLeft",
+      "file": "candidate-8.jpg",
+      "kind": "photograph",
+      "source": "https://www.nhl.com/capitals/video/logan-thompson-postgame-6391157011112",
+      "scalpOccluded": true,
+      "sourceSHA256": "44e33bbef886f918bab696c87fa27ccdb3fe534e5dfd4f5aeaf791f72b86cbd7",
+      "yawDegrees": -45.4
+    }
+  ],
+  "warnings": [
+    "На части реальных снимков шлем/кепка скрывают лоб и волосы; это ограничение точности."
+  ],
+  "likenessApproved": false
+}

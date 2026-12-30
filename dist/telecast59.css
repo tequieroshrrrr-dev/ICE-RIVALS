@@ -1,0 +1,32 @@
+body[data-air] #header{display:none!important}
+.lineup-player img,.lineup-slot img,.roster-player img,#activePortrait{background:linear-gradient(150deg,#f5fbff,#96b6cf);object-fit:cover}
+.lineup-player img,.lineup-slot img{box-sizing:border-box;border:2px solid white;box-shadow:0 1px 5px #07203e40}
+.player-face #activePortrait{width:100%;height:100%;left:0;object-fit:cover;object-position:50% 50%}
+.player-face #activeNumber{background:#0c223df7;line-height:1;padding:1px 5px;font-size:18px;border-bottom:2px solid #56dbff;left:0;bottom:0}
+img.missing-photo74{font:bold 10px/1.05 Arial,sans-serif;color:#08223a;text-align:center;background:#d7edfb}
+
+body[data-air=goalieStop] #toast, body[data-spectator=yes] #toast{display:none!important}
+body[data-air] :is(#lapHud,#celebrationHud,#replayHud) button {width:auto;white-space:nowrap;max-width:80vw}
+body[data-air] #skipCelebration small{display:none}
+.record59{opacity:0;transition:opacity .25s ease}
+.record59:is(:hover,:focus-within,.saved),body:not([data-air]) .record59{opacity:1}
+@media(pointer:coarse){.record59{opacity:1}}
+#telecast59{position:fixed;inset:0;z-index:4;pointer-events:none;width:100%;height:100%;background:none}
+body[data-air] #gameHud .scoreboard{position:absolute!important;clip-path:inset(100%)!important;width:1px!important;height:1px!important;overflow:hidden!important;pointer-events:none}
+body[data-air=opening] #gameHud>:not(.game-actions),body[data-air=replay] #gameHud>:not(.game-actions),body[data-air=goal] #gameHud>:not(.game-actions),
+body[data-spectator=yes] #gameHud :is(.bottom-controls,.radar-wrap,.player-hud,.touch-controls,.shot-meter),
+body[data-spectator=yes] #gameHud #eventBanner,body[data-air] #replayHud .replay-title,body[data-air] #replayHud .replay-track{display:none!important}
+body[data-air=opening] .game-actions,body[data-air=replay] .game-actions,body[data-air=goal] .game-actions,
+body[data-spectator=yes] .game-actions{opacity:0;transition:opacity .25s}
+body[data-air] #gameHud .game-actions:is(:hover,:focus-within){opacity:1}
+body[data-air] #lapHud,body[data-air] #replayHud,body[data-air] #celebrationHud{top:auto;left:auto;right:3vw;bottom:5vh;transform:none;width:auto;min-width:0;max-width:90vw;height:auto;padding:0;background:transparent;border:0;box-shadow:none}
+body[data-air] :is(#skipLap,#skipReplay,#skipCelebration){border:1px solid #e2f4ff63;background:#07182ccb;color:white;letter-spacing:1px;border-radius:4px;padding:10px 15px;font:bold 12px Arial,sans-serif}
+body[data-air] :is(#skipLap,#skipReplay,#skipCelebration):hover{background:#b10c26}
+/* The parent already supplies the safe inset. On compact screens reserve
+   174 broadcast units at the maximum 1.14 scale, plus a 12px gap. */
+body[data-air=goal] #skipCelebration{right:0;bottom:0}
+@media(max-width:960px){
+ body[data-air=goal] #celebrationHud{bottom:calc(6vh + min(13.25vw,23.4vh) + 12px)}
+}
+@media (pointer:coarse){body[data-air] #gameHud .game-actions{opacity:1}}
+@media(prefers-reduced-motion:reduce){body[data-air] .game-actions{transition:none}}

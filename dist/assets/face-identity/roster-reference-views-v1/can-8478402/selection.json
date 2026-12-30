@@ -1,0 +1,35 @@
+{
+  "playerId": "can-8478402",
+  "photos": [
+    {
+      "view": "front",
+      "file": "front.png",
+      "kind": "photograph",
+      "source": "Official NHL portrait, NHL id 8478402",
+      "sourceSHA256": "cdf9b83f08dacbb81b0a1d7c359322214c18a2bbe122cf92d1acfdefaa75ed6d",
+      "yawDegrees": -4.9
+    },
+    {
+      "view": "quarterRight",
+      "file": "candidate-12.jpg",
+      "kind": "photograph",
+      "source": "https://www.nhl.com/oilers/video/raw-connor-mcdavid-10-06-26-6406366320112",
+      "scalpOccluded": true,
+      "sourceSHA256": "5a5fc8cd4e94b88bc09a4b3db4ffbbc2aedfe3fe4a5379a7b89c714ae644c170",
+      "yawDegrees": 30.2
+    },
+    {
+      "view": "quarterLeft",
+      "file": "candidate-14.jpg",
+      "kind": "photograph",
+      "source": "https://www.cbc.ca/player/play/video/9.7099853",
+      "scalpOccluded": true,
+      "sourceSHA256": "35a093c7fbf79d9ba0478ac5a6f0891d46c8b093faf9aad4faaf083ca9cd36af",
+      "yawDegrees": -33.1
+    }
+  ],
+  "warnings": [
+    "На части реальных снимков шлем/кепка скрывают лоб и волосы; это ограничение точности."
+  ],
+  "likenessApproved": false
+}

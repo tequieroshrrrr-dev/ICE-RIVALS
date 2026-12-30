@@ -1,0 +1,141 @@
+/* Match preparation and controls share the cover's red and blue sides. */
+#modalRoot:has(>:is(#lineupPanel,#rosterPanel,#helpPanel,#gamepadDiagnosticsPanel):not([hidden])){
+  grid-template-columns:minmax(0,1fr);
+  padding:clamp(8px,2vmin,24px);
+  background:linear-gradient(105deg,#e4184021,#eff8ff77 40% 60%,#0069d83b);
+  backdrop-filter:blur(9px);
+}
+#modalRoot>:is(#lineupPanel,#rosterPanel,#helpPanel,#gamepadDiagnosticsPanel){
+  --navy:#112640;--red:#b50e31;--blue:#084d9e;--steel:#405871;--edge:#b6cada;
+  --ice:linear-gradient(#fff,#ecf3fa);
+  --dark:linear-gradient(160deg,#284865,#10243c 62%,#08182c);
+  color-scheme:light;color:var(--navy);
+  background:var(--arena-bg,#edf4fc);
+  background-color:#edf4fc;
+  border:1px solid #fff;border-radius:14px;
+  box-shadow:0 18px 70px #102a4840,0 0 0 1px #597aa94f,inset 4px 0 #cd1a3d,inset -4px 0 #105db8;
+  padding:clamp(18px,3.4vmin,36px);
+  max-width:100%;max-height:95vh;max-height:95dvh;overflow:auto;overscroll-behavior:contain;
+  scrollbar-width:thin;scrollbar-color:#7698b8 #e4eff7;
+}
+:is(#lineupPanel,#rosterPanel,#helpPanel,#gamepadDiagnosticsPanel) :is(.eyebrow,.lineup-eyebrow){
+  color:var(--blue);font:800 14px var(--display);letter-spacing:.09em;
+}
+:is(#lineupPanel,#rosterPanel,#helpPanel,#gamepadDiagnosticsPanel) h2{
+  font:italic 900 clamp(30px,4.8vmin,48px)/1 var(--display);
+  text-transform:uppercase;letter-spacing:-.025em;color:var(--navy);margin:8px 0 18px;
+}
+:is(#rosterPanel,#helpPanel,#lineupPanel) p{font:400 15px/1.5 var(--font);color:var(--steel)}
+:is(#rosterPanel,#helpPanel) .close-panel,#gamepadDiagnosticsPanel .gp-close{
+  color:var(--navy);background:var(--ice);border:1px solid #9cb3c6;
+  width:40px;height:40px;border-radius:8px;box-shadow:0 3px 9px #0a335119;
+}
+:is(#rosterPanel,#helpPanel) .close-panel{position:sticky;top:0;right:0;float:right;z-index:3;margin-left:12px}
+:is(#lineupPanel,#rosterPanel,#helpPanel,#gamepadDiagnosticsPanel) :is(button,select,a,summary):focus-visible{outline:3px solid #1377d1;outline-offset:2px}
+:is(#lineupPanel,#helpPanel,#gamepadDiagnosticsPanel) :is(.primary,.secondary,.text-btn){
+  min-height:44px;padding:11px 24px;margin:0;justify-content:center;
+  text-transform:uppercase;font:900 18px var(--display);letter-spacing:.035em;
+  color:var(--navy);background:var(--ice);border:1px solid #8da4bc;border-radius:7px;
+  box-shadow:inset 0 1px #fff,0 2px 5px #0c2f521a;
+}
+:is(#lineupPanel,#helpPanel,#gamepadDiagnosticsPanel) .primary{
+  color:white;font-size:21px;background:var(--dark);border-color:#96d8ff;
+  box-shadow:inset 0 0 10px #8ce5ff50,0 0 0 1px white,0 0 16px #1fafff80;
+}
+:is(#lineupPanel,#helpPanel,#gamepadDiagnosticsPanel) .primary>span{display:none}
+:is(#helpPanel,#gamepadDiagnosticsPanel) .primary{margin-top:20px}
+:is(#helpPanel,#gamepadDiagnosticsPanel) select{
+  background:#fff;border:1px solid #90a9c1;color:var(--navy);font-size:15px;
+}
+
+#lineupPanel :is(.lineup-team-tabs,.lineup-line-selector) button,
+#gamepadDiagnosticsPanel .gp-context-tabs button{
+  color:var(--navy);border:1px solid #9cb2c8;background:var(--ice);border-radius:6px;
+  box-shadow:0 2px 4px #0c2f521c;font:800 16px var(--display);
+}
+#lineupPanel .lineup-team-tabs button.active,
+#gamepadDiagnosticsPanel .gp-context-tabs button[aria-selected=true]{
+  color:#fff;background:var(--team,var(--blue));border-color:white;box-shadow:0 0 0 1px var(--team,var(--blue));
+}
+
+/* Lines and starters */
+#lineupPanel .lineup-header{border-color:var(--edge);gap:12px;flex-wrap:wrap}
+#lineupPanel h2{margin:0 auto 0 0;font-size:clamp(26px,4.2vmin,42px)}
+#lineupPanel .lineup-team-tabs button:last-child{--team:var(--red)}
+#lineupPanel .lineup-line-selector button{font-size:24px;line-height:1}
+#lineupPanel .lineup-layout section{background:#ffffffde;border-color:var(--edge);min-width:0}
+#lineupPanel h3{color:var(--navy);font:800 19px var(--display);text-transform:uppercase}
+#lineupPanel .lineup-player{color:var(--navy);border-color:#dae6ef;font-size:14px}
+#lineupPanel .lineup-player img{background:#e1ecf8}
+#lineupPanel .lineup-player-text{min-width:0;overflow-wrap:anywhere}
+#lineupPanel :is(.lineup-player,.lineup-profile) small,#lineupPanel .lineup-line span{color:var(--steel);font-size:13px}
+#lineupPanel .lineup-line{color:var(--navy);background:var(--ice);border-color:var(--edge);overflow-wrap:anywhere}
+#lineupPanel .lineup-line.active{border-left-color:var(--red);background:#e0efff}
+#lineupPanel :is(.lineup-player,.lineup-line):is(:hover,:focus-visible){
+  background:#e1efff;filter:none;box-shadow:inset 3px 0 var(--blue);
+}
+#lineupPanel .lineup-profile{border-color:var(--edge)}
+#lineupPanel .lineup-profile a,#rosterPanel .sources a{color:var(--blue);font-size:14px}
+#lineupPanel .lineup-slot{padding:0}
+#lineupPanel .lineup-slot strong{
+  font:800 13px var(--display);max-width:min(112px,25vw);text-overflow:ellipsis;white-space:nowrap;
+}
+#lineupPanel .lineup-slot.selected strong{background:var(--red)}
+#lineupPanel .lineup-slot small{font:800 13px var(--display);text-shadow:0 1px #fff}
+#lineupPanel .lineup-footer{flex-wrap:wrap}
+#lineupPanel .lineup-status{flex:1 1 220px}
+#lineupPanel .lineup-footer button{width:auto}
+
+/* Roster and controls */
+#rosterPanel .roster-team-title{color:var(--blue);text-transform:uppercase;font-style:italic}
+#rosterPanel .roster-team-title:nth-of-type(2){color:var(--red)}
+#rosterPanel .roster-grid{grid-template-columns:repeat(auto-fit,minmax(min(124px,46%),1fr))}
+#rosterPanel .roster-player{border-color:var(--edge);background:linear-gradient(#d2eaff,#fff 79%);border-radius:7px}
+#rosterPanel .roster-grid:nth-of-type(2) .roster-player{background:linear-gradient(#ffd6dd,#fff 79%)}
+#rosterPanel .roster-number{color:var(--blue);text-shadow:0 1px 3px #fff;left:6px;top:5px;font:italic 900 21px var(--display)}
+#rosterPanel .roster-grid:nth-of-type(2) .roster-number{color:var(--red)}
+#rosterPanel .roster-player strong{font:800 15px var(--display)}
+#rosterPanel .roster-player small{font:700 12px var(--display);color:var(--steel)}
+#rosterPanel .sources{font-size:15px;color:var(--steel);overflow-wrap:anywhere}
+#helpPanel .control-table>div{
+  grid-template-columns:1fr 1fr 1.3fr;gap:12px;padding:12px;
+  font-size:14px;line-height:1.4;overflow-wrap:anywhere;background:#ffffffbf;
+}
+#helpPanel .control-table>div:first-child{background:var(--dark);border-radius:6px 6px 0 0}
+#helpPanel .control-table b{font:800 14px var(--display);letter-spacing:.05em;color:#fff}
+#helpPanel .control-table kbd{color:var(--blue);font:800 16px var(--display)}
+#helpPanel .help-note{font-size:14px!important}
+#helpPanel .rules-note{background:#ffffffd9;border-color:var(--red)}
+#helpPanel .rules-note strong{color:var(--navy);font:800 18px var(--display)}
+
+/* The device diagram keeps its dark shell and colored face buttons. */
+#gamepadDiagnosticsPanel :is(p,label,summary,.gp-capture-status,.gp-details summary span,
+ .gp-binding-list small,.gp-layout-footer span,[data-binding-kind],.gp-selected h3){
+  color:var(--steel)!important;font-size:14px!important;
+}
+#gamepadDiagnosticsPanel .gp-diagram{color:#fff}
+#gamepadDiagnosticsPanel .gp-assignment{background:#ffffffdf;border-color:var(--edge);border-top-color:var(--red)}
+#gamepadDiagnosticsPanel[data-context=defense] .gp-assignment{border-top-color:var(--blue)}
+#gamepadDiagnosticsPanel .gp-context-tabs [data-context=attack]{--team:var(--red)}
+#gamepadDiagnosticsPanel .gp-selected-symbol{color:#fff}
+#gamepadDiagnosticsPanel :is(.gp-assignment-kicker,.gp-link-button,output,[data-row-button]){color:var(--blue);font-size:14px}
+#gamepadDiagnosticsPanel .gp-binding-list button{background:var(--ice);border-color:var(--edge)}
+#gamepadDiagnosticsPanel .gp-binding-list button.selected{border-color:var(--blue)}
+#gamepadDiagnosticsPanel .gp-save-state{color:#12663c;font-size:14px}
+#gamepadDiagnosticsPanel .gp-save-state.session-only{color:#844207}
+#gamepadDiagnosticsPanel pre{color:var(--navy);background:#ffffffdf;font-size:13px}
+#gamepadDiagnosticsPanel .gp-settings input{accent-color:var(--blue)}
+
+@media(max-width:700px){
+  #lineupPanel .lineup-status{flex-basis:100%}
+  #lineupPanel .lineup-footer button{flex:auto;padding-inline:10px;font-size:17px}
+  #lineupPanel .lineup-layout{display:flex;flex-direction:column}
+  #lineupPanel .lineup-field{order:-1;min-height:0}
+  #lineupPanel .lineup-rink{height:365px}
+  #lineupPanel .lineup-list-scroll{max-height:230px}
+  #lineupPanel .lineup-line-selector{gap:12px}
+  #helpPanel .control-table>div{padding:10px 4px;gap:6px;font-size:13px}
+  #helpPanel .control-table :is(b,kbd){font-size:13px;letter-spacing:0}
+  #gamepadDiagnosticsPanel .gp-toolbar{flex-wrap:wrap}
+  #gamepadDiagnosticsPanel .gp-binding-list{grid-template-columns:1fr}
+}

@@ -1,0 +1,75 @@
+{
+  "playerId": "can-8479542",
+  "photos": [
+    {
+      "view": "front",
+      "file": "front.png",
+      "kind": "photograph",
+      "source": "Official NHL portrait, NHL id 8479542",
+      "sourceSHA256": "56a89a341051f617c5ea2fda04e38d1d57c285b99d778a3f3cbd7d7e8c3666e2",
+      "yawDegrees": 1.1
+    },
+    {
+      "view": "quarterLeft",
+      "file": "candidate-2.jpg",
+      "kind": "photograph",
+      "source": "https://thehockeynews.com/nhl/tampa-bay-lightning/latest-news/brandon-hagel-postgame-interview-following-4-3-overtime-loss-to-seattle",
+      "scalpOccluded": true,
+      "sourceSHA256": "1228f5c7d94ddd628986ad0eec5585b92a4a4c358d28532a1c38daab5ad39208",
+      "yawDegrees": -33.9
+    },
+    {
+      "view": "quarterRight",
+      "file": "generated-turnaround-v1.webp",
+      "kind": "generated",
+      "roi": [
+        0.5,
+        0,
+        0.5,
+        0.5
+      ],
+      "source": "Built-in image generation, official frontal portrait as identity reference",
+      "sourceSHA256": "66534e48227c8d1bee6a7a0d706d0e06449e10362db56604a8045bcad0e6c859",
+      "yawDegrees": 23.5,
+      "originalSourceSHA256": "c9a041754fd4534db5c4bdc585a69a84d1b2afbb3d4722b45bdd6f33328c1ddb",
+      "encoding": "lossless-webp"
+    },
+    {
+      "view": "left",
+      "file": "generated-turnaround-v1.webp",
+      "kind": "generated",
+      "roi": [
+        0,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "source": "Built-in image generation, official frontal portrait as identity reference",
+      "sourceSHA256": "66534e48227c8d1bee6a7a0d706d0e06449e10362db56604a8045bcad0e6c859",
+      "yawDegrees": -46.7,
+      "originalSourceSHA256": "c9a041754fd4534db5c4bdc585a69a84d1b2afbb3d4722b45bdd6f33328c1ddb",
+      "encoding": "lossless-webp"
+    },
+    {
+      "view": "right",
+      "file": "generated-turnaround-v1.webp",
+      "kind": "generated",
+      "roi": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "source": "Built-in image generation, official frontal portrait as identity reference",
+      "sourceSHA256": "66534e48227c8d1bee6a7a0d706d0e06449e10362db56604a8045bcad0e6c859",
+      "yawDegrees": 53.7,
+      "originalSourceSHA256": "c9a041754fd4534db5c4bdc585a69a84d1b2afbb3d4722b45bdd6f33328c1ddb",
+      "encoding": "lossless-webp"
+    }
+  ],
+  "warnings": [
+    "На части реальных снимков шлем/кепка скрывают лоб и волосы; это ограничение точности.",
+    "Сгенерированные ракурсы — художественные оценки; не реальные фотографии и не измерения головы."
+  ],
+  "likenessApproved": false
+}

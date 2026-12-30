@@ -1,0 +1,69 @@
+{
+  "playerId": "rus-8481014",
+  "photos": [
+    {
+      "view": "front",
+      "file": "front.png",
+      "kind": "photograph",
+      "source": "Official NHL portrait, NHL id 8481014",
+      "sourceSHA256": "323ed919723a65ec0b2498fdd380328427d0c12e571519759e0a2ff83c56f83e",
+      "yawDegrees": 2.6
+    },
+    {
+      "view": "quarterRight",
+      "file": "candidate-4.jpg",
+      "kind": "photograph",
+      "source": "https://www.nhl.com/islanders/video/breakup-day-alexander-romanov-6393161208112",
+      "scalpOccluded": true,
+      "sourceSHA256": "2f884ea7f5caf45d1fe2f05261ca1d8fa14d953512e90bee910b1ab130e4579b",
+      "yawDegrees": 31.4
+    },
+    {
+      "view": "quarterLeft",
+      "file": "generated-turnaround-v1.webp",
+      "kind": "generated",
+      "roi": [
+        0,
+        0,
+        0.5,
+        0.5
+      ],
+      "source": "Built-in image generation, official frontal portrait as identity reference",
+      "sourceSHA256": "2088af5e29b7f30383c7670652bce75c7dc1f9ef409dda1b181d303dcfb5576d",
+      "yawDegrees": -21.7
+    },
+    {
+      "view": "left",
+      "file": "generated-turnaround-v1.webp",
+      "kind": "generated",
+      "roi": [
+        0,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "source": "Built-in image generation, official frontal portrait as identity reference",
+      "sourceSHA256": "2088af5e29b7f30383c7670652bce75c7dc1f9ef409dda1b181d303dcfb5576d",
+      "yawDegrees": -45.4
+    },
+    {
+      "view": "right",
+      "file": "generated-turnaround-v1.webp",
+      "kind": "generated",
+      "roi": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "source": "Built-in image generation, official frontal portrait as identity reference",
+      "sourceSHA256": "2088af5e29b7f30383c7670652bce75c7dc1f9ef409dda1b181d303dcfb5576d",
+      "yawDegrees": 53.3
+    }
+  ],
+  "warnings": [
+    "На части реальных снимков шлем/кепка скрывают лоб и волосы; это ограничение точности.",
+    "Сгенерированные ракурсы — художественные оценки; не реальные фотографии и не измерения головы."
+  ],
+  "likenessApproved": false
+}

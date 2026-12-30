@@ -1,0 +1,12 @@
+#iceTrack73{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:1}
+#iceTrack73 .puckDot,#iceTrack73 .skaterTag{position:absolute;left:0;top:0;will-change:transform}
+#iceTrack73 .puckDot{box-sizing:content-box;width:clamp(6px,.83vh,10px);height:clamp(6px,.83vh,10px);border-radius:50%;background:#070e19;border:2px solid #ffed54;box-shadow:0 0 0 1.4px #10192a,0 0 0 3px #ffffffe6}
+#iceTrack73 .skaterTag{white-space:nowrap;border-radius:3px;background:#07182eed;color:white;box-shadow:0 1px 4px #001e3e55;font:bold clamp(11px,1.32vh,16px)/1.68 Arial,sans-serif;letter-spacing:.035em;--accent:#1ce3fc}
+#iceTrack73 .skaterTag[data-team=CAN]{--accent:#ffac53}
+#iceTrack73 b{display:inline-block;color:#001228;background:var(--accent);padding:0 .4em;border-radius:3px 0 0 3px}
+#iceTrack73 span{padding:0 .52em}
+#iceTrack73 .skaterTag:after{position:absolute;content:"";top:100%;left:50%;transform:translateX(-50%);border:5px solid transparent;border-top-color:#07182e}
+#iceTrack73 :is([data-edge=below],[data-edge=up]):after{top:auto;bottom:100%;border-color:transparent;border-bottom-color:#07182e}
+#iceTrack73 :is([data-edge=left],[data-edge=right],[data-edge=up],[data-edge=down]) span{display:none}
+#iceTrack73 [data-edge=left]:after,#iceTrack73 [data-edge=right]:after{left:100%;top:50%;transform:translateY(-50%);border-color:transparent;border-left-color:#07182e}
+#iceTrack73 [data-edge=left]:after{left:auto;right:100%;border-color:transparent;border-right-color:#07182e}

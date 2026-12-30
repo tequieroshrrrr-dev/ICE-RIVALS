@@ -1,0 +1,29 @@
+Real anatomical character assets downloaded 2026-10-24.
+
+Preferred base and clothes:
+Source: https://github.com/kblood/CharacterCreator
+Assets: output/base_body_anim.glb, output/clothing_shirt.glb,
+output/clothing_shorts.glb, output/clothing_hoodie.glb, output/clothing_boots.glb,
+output/base_body.joints.json, output/clothing.json, output/asset_licenses.json.
+Downloaded from each file's public raw.githubusercontent.com URL in that repository.
+License: CC0-1.0 for these generated GLB/data assets, explicitly documented in
+https://github.com/kblood/CharacterCreator/blob/master/LICENSE-NOTES.md
+The original license notes are bundled as CC0-CHARACTER-LICENSE.md.
+The generator's source code is GPL; its source code is not bundled or used here.
+Assets originate from the MakeHuman CC0 system pack plus original CC0 generated data.
+CharacterCreator author: Kasper Olesen (kblood). Attribution is optional under CC0.
+These are generic anatomical humans, not face scans of NHL players.
+
+Alternative base (player-base.glb):
+Title: Male base mesh - 3D Person, Rigged A-pose
+Creator: Innerscene, adapted from MakeHuman CC0 assets
+License: CC0-1.0, public domain.
+Source page: https://www.innerscene.com/tools/library/3d-parts/male-base-mesh-3d-person-rigged-a-pose-380e6d89
+Public download: https://www.innerscene.com/api/library/male-base-mesh-3d-person-rigged-a-pose-380e6d89/download
+No clothing/textures: 163-bone anatomical male with clay material, approximately 109k triangles.
+
+Loader modules:
+GLTFLoader.js, BufferGeometryUtils.js, SkeletonUtils.js: Three.js release r170,
+https://github.com/mrdoob/three.js/tree/r170/examples/jsm
+Copyright Three.js Authors, MIT (same license as bundled three.module.js).
+Imports were changed to local relative paths. No other module code changes.

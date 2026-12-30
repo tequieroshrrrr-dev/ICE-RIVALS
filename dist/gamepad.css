@@ -1,0 +1,3 @@
+.gamepad-status{font-size:10px;line-height:1.5;color:#9cb3c7;margin:10px 0 0}.gamepad-connected .gamepad-status{color:#c1e9b0}.pad-hint{display:none}.controller-input .pad-hint{display:inline}.controller-help{font-size:11px;line-height:1.7;color:#bfd0df;margin:0 0 16px}.controller-input .bottom-controls{flex-wrap:wrap;max-width:850px}.controller-input .bottom-controls .pad-hint{color:#c1e9b0}
+
+.controller-input .bottom-controls>span:not(.pad-hint){display:none!important}.input-mode-row{margin:12px 0 8px}.input-mode-row select{max-width:220px}

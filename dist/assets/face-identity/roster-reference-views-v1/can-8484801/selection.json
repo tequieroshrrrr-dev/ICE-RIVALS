@@ -1,0 +1,69 @@
+{
+  "playerId": "can-8484801",
+  "photos": [
+    {
+      "view": "front",
+      "file": "front.png",
+      "kind": "photograph",
+      "source": "Official NHL portrait, NHL id 8484801",
+      "sourceSHA256": "ca8d0f15ce9623b6629d612b9afcd2f1ea2187c1b3cabb8184ca5186c4611815",
+      "yawDegrees": -2.0
+    },
+    {
+      "view": "quarterLeft",
+      "file": "candidate-6.jpg",
+      "kind": "photograph",
+      "source": "https://www.nhl.com/news/draft-class-podcast-macklin-celebrini-no-doubt-prospect",
+      "scalpOccluded": true,
+      "sourceSHA256": "9337f4b05b2e47a6cb678c58cf8604f44c0ee7b50f053ad7a8953cc66d278f96",
+      "yawDegrees": -27.6
+    },
+    {
+      "view": "quarterRight",
+      "file": "generated-turnaround-v1.webp",
+      "kind": "generated",
+      "roi": [
+        0.5,
+        0,
+        0.5,
+        0.5
+      ],
+      "source": "Built-in image generation, official frontal portrait as identity reference",
+      "sourceSHA256": "42ae636d2a2cb3779926f16c7e43b3f31220258ec40a18e5eba5d858667251db",
+      "yawDegrees": 25.9
+    },
+    {
+      "view": "left",
+      "file": "generated-turnaround-v1.webp",
+      "kind": "generated",
+      "roi": [
+        0,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "source": "Built-in image generation, official frontal portrait as identity reference",
+      "sourceSHA256": "42ae636d2a2cb3779926f16c7e43b3f31220258ec40a18e5eba5d858667251db",
+      "yawDegrees": -52.1
+    },
+    {
+      "view": "right",
+      "file": "generated-turnaround-v1.webp",
+      "kind": "generated",
+      "roi": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "source": "Built-in image generation, official frontal portrait as identity reference",
+      "sourceSHA256": "42ae636d2a2cb3779926f16c7e43b3f31220258ec40a18e5eba5d858667251db",
+      "yawDegrees": 53.0
+    }
+  ],
+  "warnings": [
+    "На части реальных снимков шлем/кепка скрывают лоб и волосы; это ограничение точности.",
+    "Сгенерированные ракурсы — художественные оценки; не реальные фотографии и не измерения головы."
+  ],
+  "likenessApproved": false
+}

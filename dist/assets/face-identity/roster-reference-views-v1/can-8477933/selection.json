@@ -1,0 +1,69 @@
+{
+  "playerId": "can-8477933",
+  "photos": [
+    {
+      "view": "front",
+      "file": "front.png",
+      "kind": "photograph",
+      "source": "Official NHL portrait, NHL id 8477933",
+      "sourceSHA256": "2f6de3f17a2b4adb31d89589d0fdc587bf7f0fa32af39f5ece19a4b783a297a0",
+      "yawDegrees": -0.0
+    },
+    {
+      "view": "quarterLeft",
+      "file": "candidate-1.jpg",
+      "kind": "photograph",
+      "source": "https://www.nhl.com/panthers/video/fla-at-buf-sam-reinhart-postgame-6406714474112",
+      "scalpOccluded": true,
+      "sourceSHA256": "d080989bd13db88e50af04bcbd7be71ac5bfaaf0b43b14b540b04c7201f66581",
+      "yawDegrees": -24.4
+    },
+    {
+      "view": "quarterRight",
+      "file": "generated-turnaround-v1.webp",
+      "kind": "generated",
+      "roi": [
+        0.5,
+        0,
+        0.5,
+        0.5
+      ],
+      "source": "Built-in image generation, official frontal portrait as identity reference",
+      "sourceSHA256": "115a3f143f921ffd6b437399ef9e5759c315c8483dc672aac7677cb6c06caf74",
+      "yawDegrees": 28.3
+    },
+    {
+      "view": "left",
+      "file": "generated-turnaround-v1.webp",
+      "kind": "generated",
+      "roi": [
+        0,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "source": "Built-in image generation, official frontal portrait as identity reference",
+      "sourceSHA256": "115a3f143f921ffd6b437399ef9e5759c315c8483dc672aac7677cb6c06caf74",
+      "yawDegrees": -45.1
+    },
+    {
+      "view": "right",
+      "file": "generated-turnaround-v1.webp",
+      "kind": "generated",
+      "roi": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "source": "Built-in image generation, official frontal portrait as identity reference",
+      "sourceSHA256": "115a3f143f921ffd6b437399ef9e5759c315c8483dc672aac7677cb6c06caf74",
+      "yawDegrees": 43.4
+    }
+  ],
+  "warnings": [
+    "На части реальных снимков шлем/кепка скрывают лоб и волосы; это ограничение точности.",
+    "Сгенерированные ракурсы — художественные оценки; не реальные фотографии и не измерения головы."
+  ],
+  "likenessApproved": false
+}

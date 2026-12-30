@@ -1,0 +1,35 @@
+{
+  "playerId": "can-8477948",
+  "photos": [
+    {
+      "view": "front",
+      "file": "front.png",
+      "kind": "photograph",
+      "source": "Official NHL portrait, NHL id 8477948",
+      "sourceSHA256": "08824d1e17c56d36fa8ce8cd16beebe5a8c7af2e2ea0f9a7c760d515f84fed09",
+      "yawDegrees": 0.1
+    },
+    {
+      "view": "quarterLeft",
+      "file": "candidate-3.jpg",
+      "kind": "photograph",
+      "source": "https://www.nhl.com/flyers/video/10-13-phi-vs-sea-postgame-travis-sanheim-6406819286112",
+      "scalpOccluded": true,
+      "sourceSHA256": "728570e57206ca4853233ec8669e0adfb69c430eeffb9ac1cc77a336bfc1f843",
+      "yawDegrees": -28.8
+    },
+    {
+      "view": "quarterRight",
+      "file": "candidate-10.jpg",
+      "kind": "photograph",
+      "source": "https://www.nbcsportsphiladelphia.com/nhl/philadelphia-flyers/flyers-travis-sanheim-gets-first-taste-milan-cortina-olympics-team-canada/714374/",
+      "scalpOccluded": true,
+      "sourceSHA256": "6acabc89f03e8918b2191931142714fb866e05c506f9e8f66db5d95534a9271e",
+      "yawDegrees": 28.1
+    }
+  ],
+  "warnings": [
+    "На части реальных снимков шлем/кепка скрывают лоб и волосы; это ограничение точности."
+  ],
+  "likenessApproved": false
+}

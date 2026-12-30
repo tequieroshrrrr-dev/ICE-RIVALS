@@ -1,0 +1,389 @@
+[
+  {
+    "requestedName": "Joe Thornton",
+    "id": "8466138",
+    "first": "Joe",
+    "last": "Thornton",
+    "position": "C",
+    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8466138.png",
+    "bytes": 203187
+  },
+  {
+    "requestedName": "Andrei Markov",
+    "id": "8467496",
+    "first": "Andrei",
+    "last": "Markov",
+    "position": "D",
+    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8467496.png",
+    "bytes": 139124
+  },
+  {
+    "requestedName": "Pavel Datsyuk",
+    "id": "8467514",
+    "first": "Pavel",
+    "last": "Datsyuk",
+    "position": "C",
+    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8467514.png",
+    "bytes": 226704
+  },
+  {
+    "requestedName": "Jay Bouwmeester",
+    "id": "8470151",
+    "first": "Jay",
+    "last": "Bouwmeester",
+    "position": "D",
+    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8470151.png",
+    "bytes": 210661
+  },
+  {
+    "requestedName": "Ryan Getzlaf",
+    "id": "8470612",
+    "first": "Ryan",
+    "last": "Getzlaf",
+    "position": "C",
+    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8470612.png",
+    "bytes": 136001
+  },
+  {
+    "requestedName": "Brent Burns",
+    "id": "8470613",
+    "first": "Brent",
+    "last": "Burns",
+    "position": "D",
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8470613.png",
+    "bytes": 96821
+  },
+  {
+    "requestedName": "Corey Perry",
+    "id": "8470621",
+    "first": "Corey",
+    "last": "Perry",
+    "position": "R",
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8470621.png",
+    "bytes": 81280
+  },
+  {
+    "id": 8470638,
+    "first": "Patrice",
+    "last": "Bergeron",
+    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8470638.png",
+    "bytes": 196826
+  },
+  {
+    "id": 8470642,
+    "first": "Shea",
+    "last": "Weber",
+    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8470642.png",
+    "bytes": 139129
+  },
+  {
+    "requestedName": "Corey Crawford",
+    "id": "8470645",
+    "first": "Corey",
+    "last": "Crawford",
+    "position": "G",
+    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8470645.png",
+    "bytes": 134403
+  },
+  {
+    "id": 8471214,
+    "first": "Alex",
+    "last": "Ovechkin",
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WSH/8471214.png",
+    "bytes": 109487
+  },
+  {
+    "id": 8471215,
+    "first": "Evgeni",
+    "last": "Malkin",
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8471215.png",
+    "bytes": 85548
+  },
+  {
+    "requestedName": "Alexei Emelin",
+    "id": "8471296",
+    "first": "Alexei",
+    "last": "Emelin",
+    "position": "D",
+    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8471296.png",
+    "bytes": 128457
+  },
+  {
+    "id": 8471675,
+    "first": "Sidney",
+    "last": "Crosby",
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/PIT/8471675.png",
+    "bytes": 84058
+  },
+  {
+    "id": 8471679,
+    "first": "Carey",
+    "last": "Price",
+    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8471679.png",
+    "bytes": 155887
+  },
+  {
+    "requestedName": "Marc-Edouard Vlasic",
+    "id": "8471709",
+    "first": "Marc-Edouard",
+    "last": "Vlasic",
+    "position": "D",
+    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8471709.png",
+    "bytes": 173689
+  },
+  {
+    "id": 8473419,
+    "first": "Brad",
+    "last": "Marchand",
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/FLA/8473419.png",
+    "bytes": 88660
+  },
+  {
+    "requestedName": "Claude Giroux",
+    "id": "8473512",
+    "first": "Claude",
+    "last": "Giroux",
+    "position": "R",
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/OTT/8473512.png",
+    "bytes": 122999
+  },
+  {
+    "id": 8473573,
+    "first": "Artem",
+    "last": "Anisimov",
+    "birthDate": "1988-05-24",
+    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8473573.png",
+    "bytes": 196785
+  },
+  {
+    "requestedName": "Semyon Varlamov",
+    "id": "8473575",
+    "first": "Semyon",
+    "last": "Varlamov",
+    "position": "G",
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NYI/8473575.png",
+    "bytes": 103178
+  },
+  {
+    "requestedName": "Nikolay Kulemin",
+    "id": "8473579",
+    "first": "Nikolay",
+    "last": "Kulemin",
+    "position": "L",
+    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8473579.png",
+    "bytes": 146016
+  },
+  {
+    "requestedName": "Jonathan Toews",
+    "id": "8473604",
+    "first": "Jonathan",
+    "last": "Toews",
+    "position": "C",
+    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8473604.png",
+    "bytes": 176278
+  },
+  {
+    "requestedName": "Logan Couture",
+    "id": "8474053",
+    "first": "Logan",
+    "last": "Couture",
+    "position": "C",
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8474053.png",
+    "bytes": 169340
+  },
+  {
+    "requestedName": "Evgenii Dadonov",
+    "id": "8474149",
+    "first": "Evgenii",
+    "last": "Dadonov",
+    "position": "L",
+    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8474149.png",
+    "bytes": 161361
+  },
+  {
+    "requestedName": "Jake Muzzin",
+    "id": "8474162",
+    "first": "Jake",
+    "last": "Muzzin",
+    "position": "D",
+    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8474162.png",
+    "bytes": 199955
+  },
+  {
+    "id": 8474563,
+    "first": "Drew",
+    "last": "Doughty",
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8474563.png",
+    "bytes": 87444
+  },
+  {
+    "requestedName": "Steven Stamkos",
+    "id": "8474564",
+    "first": "Steven",
+    "last": "Stamkos",
+    "position": "C",
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NSH/8474564.png",
+    "bytes": 95522
+  },
+  {
+    "requestedName": "Alex Pietrangelo",
+    "id": "8474565",
+    "first": "Alex",
+    "last": "Pietrangelo",
+    "position": "D",
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/VGK/8474565.png",
+    "bytes": 197808
+  },
+  {
+    "requestedName": "Braden Holtby",
+    "id": "8474651",
+    "first": "Braden",
+    "last": "Holtby",
+    "position": "G",
+    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8474651.png",
+    "bytes": 235814
+  },
+  {
+    "id": 8475158,
+    "first": "Ryan",
+    "last": "O'Reilly",
+    "birthDate": "1991-02-07",
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/NSH/8475158.png",
+    "bytes": 98137
+  },
+  {
+    "requestedName": "John Tavares",
+    "id": "8475166",
+    "first": "John",
+    "last": "Tavares",
+    "position": "C",
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8475166.png",
+    "bytes": 93493
+  },
+  {
+    "requestedName": "Matt Duchene",
+    "id": "8475168",
+    "first": "Matt",
+    "last": "Duchene",
+    "position": "C",
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DAL/8475168.png",
+    "bytes": 169738
+  },
+  {
+    "requestedName": "Dmitry Kulikov",
+    "id": "8475179",
+    "first": "Dmitry",
+    "last": "Kulikov",
+    "position": "D",
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/FLA/8475179.png",
+    "bytes": 93412
+  },
+  {
+    "id": 8475200,
+    "first": "Dmitry",
+    "last": "Orlov",
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/SJS/8475200.png",
+    "bytes": 91044
+  },
+  {
+    "id": 8475683,
+    "first": "Sergei",
+    "last": "Bobrovsky",
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TOR/8475683.png",
+    "bytes": 92519
+  },
+  {
+    "requestedName": "Evgeny Kuznetsov",
+    "id": "8475744",
+    "first": "Evgeny",
+    "last": "Kuznetsov",
+    "position": "C",
+    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8475744.png",
+    "bytes": 216474
+  },
+  {
+    "requestedName": "Vladimir Tarasenko",
+    "id": "8475765",
+    "first": "Vladimir",
+    "last": "Tarasenko",
+    "position": "R",
+    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8475765.png",
+    "bytes": 150936
+  },
+  {
+    "id": 8475828,
+    "first": "Ivan",
+    "last": "Telegin",
+    "headshot": "https://fhr.ru/upload/resize_cache/uf/3f5/200_200_2/RUS_TELEGIN_IVAN_UPLOAD.jpg",
+    "source": "https://fhr.ru/players/1007/",
+    "bytes": 19064
+  },
+  {
+    "requestedName": "Alexey Marchenko",
+    "id": "8476289",
+    "first": "Alexey",
+    "last": "Marchenko",
+    "position": "D",
+    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8476289.png",
+    "bytes": 154066
+  },
+  {
+    "requestedName": "Nikita Nesterov",
+    "id": "8476300",
+    "first": "Nikita",
+    "last": "Nesterov",
+    "position": "D",
+    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8476300.png",
+    "bytes": 128340
+  },
+  {
+    "id": 8476453,
+    "first": "Nikita",
+    "last": "Kucherov",
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8476453.png",
+    "bytes": 94023
+  },
+  {
+    "requestedName": "Vladislav Namestnikov",
+    "id": "8476480",
+    "first": "Vladislav",
+    "last": "Namestnikov",
+    "position": "C",
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/WPG/8476480.png",
+    "bytes": 93500
+  },
+  {
+    "requestedName": "Andrei Vasilevskiy",
+    "id": "8476883",
+    "first": "Andrei",
+    "last": "Vasilevskiy",
+    "position": "G",
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/TBL/8476883.png",
+    "bytes": 92941
+  },
+  {
+    "requestedName": "Artemi Panarin",
+    "id": "8478550",
+    "first": "Artemi",
+    "last": "Panarin",
+    "position": "L",
+    "headshot": "https://assets.nhle.com/mugs/nhl/20262027/LAK/8478550.png",
+    "bytes": 88499
+  },
+  {
+    "id": 8479458,
+    "first": "Nikita",
+    "last": "Zaitsev",
+    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8479458.png",
+    "bytes": 183167
+  },
+  {
+    "requestedName": "Vadim Shipachyov",
+    "id": "8479650",
+    "first": "Vadim",
+    "last": "Shipachyov",
+    "position": "C",
+    "headshot": "https://assets.nhle.com/mugs/nhl/latest/8479650.png",
+    "bytes": 152167
+  }
+]

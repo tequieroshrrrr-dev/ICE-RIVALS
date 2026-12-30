@@ -1,0 +1,31 @@
+{
+  "playerId": "rus-ovechkin",
+  "photos": [
+    {
+      "view": "front",
+      "file": "real-0.png",
+      "source": "Existing official NHL portrait 8471214.png",
+      "kind": "photograph",
+      "sourceSHA256": "4e754a1c588e9e0becc0455d74a100b9ba0520cf064101f766fa70d620dc17b3"
+    },
+    {
+      "view": "quarterLeft",
+      "file": "real-1.jpg",
+      "source": "https://www.nhl.com/capitals/video/alex-ovechkin-september-18-6379748478112 at 03:00",
+      "kind": "photograph",
+      "sourceSHA256": "8a2a09e9e3dc113086cfd9eef6f0d6a4643bde64484d2626507b2a24ac03aa63"
+    },
+    {
+      "view": "right",
+      "file": "real-2.jpg",
+      "source": "User-supplied reference, 2026-10-26",
+      "kind": "photograph",
+      "sourceSHA256": "f2a67ebbd29798400b077b9c1677392c8b6dc7693efd1624e62e5388aea08781"
+    }
+  ],
+  "warnings": [
+    "Первый присланный полный профиль сохранён для ручного сравнения: текущий распознаватель не нашёл на нём ориентиры.",
+    "Кадр интервью закрывает часть лба кепкой; затылок и причёска по нему не восстанавливаются.",
+    "Набор предназначен для локальной подгонки; сходство пока не утверждено."
+  ]
+}

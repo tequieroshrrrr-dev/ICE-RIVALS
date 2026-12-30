@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="288" viewBox="0 0 112 124">
+  <defs><path id="leaf" d="M56 5 L64 24 L71 20 L68 44 L84 32 L89 40 L103 37 L98 58 L105 63 L81 83 L85 95 L61 91 L62 119 L51 119 L52 91 L28 95 L32 83 L8 63 L15 58 L10 37 L24 40 L29 32 L45 44 L42 20 L49 24 Z"/><clipPath id="clip"><use href="#leaf"/></clipPath></defs>
+  <use href="#leaf" fill="#a9afb7" stroke="#f0eeea" stroke-width="4" stroke-linejoin="miter"/>
+  <use href="#leaf" fill="none" stroke="#5a1a20" stroke-width=".8"/>
+  <g clip-path="url(#clip)">
+    <path d="M56 8 L56 89 L29 33 L48 63 Z M56 89 L12 40 L36 64 Z M56 89 L10 63 L36 79 Z M56 89 L101 38 L75 63 Z" fill="#7b838e"/>
+    <path d="M56 8 L63 50 L56 89 Z M56 89 L69 22 L64 64 Z M56 89 L84 34 L73 68 Z M56 89 L103 63 L78 79 Z" fill="#c5c9ce"/>
+    <path d="M56 17 L56 115 M56 88 L27 50 M56 88 L85 50 M56 88 L21 68 M56 88 L93 68" fill="none" stroke="#65707c" stroke-width=".75"/>
+  </g>
+</svg>

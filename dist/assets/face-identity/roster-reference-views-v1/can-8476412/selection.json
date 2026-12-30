@@ -1,0 +1,76 @@
+{
+  "playerId": "can-8476412",
+  "photos": [
+    {
+      "view": "front",
+      "file": "front.png",
+      "kind": "photograph",
+      "source": "Official NHL portrait, NHL id 8476412",
+      "sourceSHA256": "ef7464d73e826658d52a07a659ab1f5ad64773180b38b15b396c4950da49ffa8",
+      "yawDegrees": -1.6
+    },
+    {
+      "view": "quarterLeft",
+      "file": "candidate-4.jpg",
+      "kind": "photograph",
+      "source": "https://www.youtube.com/watch?v=sn9elIXsv3M",
+      "scalpOccluded": true,
+      "roi": [
+        0.45,
+        0,
+        0.55,
+        1
+      ],
+      "roiPurpose": "subject-isolation",
+      "sourceSHA256": "ac79df5fbae28ed77d2bf75d44a77a10299cc038dd3116414e4dfec0accb3f29",
+      "yawDegrees": -29.7
+    },
+    {
+      "view": "quarterRight",
+      "file": "generated-turnaround-v1.webp",
+      "kind": "generated",
+      "roi": [
+        0.5,
+        0,
+        0.5,
+        0.5
+      ],
+      "source": "Built-in image generation, official frontal portrait as identity reference",
+      "sourceSHA256": "68bf17e98ab480f4d425db402e7d3260bdb69295fa12a8369a5f7a1d5db8472c",
+      "yawDegrees": 23.4
+    },
+    {
+      "view": "left",
+      "file": "generated-turnaround-v1.webp",
+      "kind": "generated",
+      "roi": [
+        0,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "source": "Built-in image generation, official frontal portrait as identity reference",
+      "sourceSHA256": "68bf17e98ab480f4d425db402e7d3260bdb69295fa12a8369a5f7a1d5db8472c",
+      "yawDegrees": -51.1
+    },
+    {
+      "view": "right",
+      "file": "generated-turnaround-v1.webp",
+      "kind": "generated",
+      "roi": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "source": "Built-in image generation, official frontal portrait as identity reference",
+      "sourceSHA256": "68bf17e98ab480f4d425db402e7d3260bdb69295fa12a8369a5f7a1d5db8472c",
+      "yawDegrees": 52.8
+    }
+  ],
+  "warnings": [
+    "На части реальных снимков шлем/кепка скрывают лоб и волосы; это ограничение точности.",
+    "Сгенерированные ракурсы — художественные оценки; не реальные фотографии и не измерения головы."
+  ],
+  "likenessApproved": false
+}

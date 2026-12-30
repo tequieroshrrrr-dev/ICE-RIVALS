@@ -1,0 +1,73 @@
+{
+  "playerId": "can-8475311",
+  "photos": [
+    {
+      "view": "front",
+      "file": "front.png",
+      "kind": "photograph",
+      "source": "Official NHL portrait, NHL id 8475311",
+      "sourceSHA256": "960a0c08609e26fe858fd43ef230e5ade78ab2296eb0a53e4f7384277a8c4c38",
+      "yawDegrees": 2.8
+    },
+    {
+      "view": "quarterLeft",
+      "file": "generated-turnaround-v1.webp",
+      "kind": "generated",
+      "roi": [
+        0,
+        0,
+        0.5,
+        0.5
+      ],
+      "source": "Built-in image generation, official frontal portrait as identity reference",
+      "sourceSHA256": "f78b20e836b20b50e278574d9c3b5c5068b42f78c56bc644807ec5856fdd51b5",
+      "yawDegrees": -21.2
+    },
+    {
+      "view": "quarterRight",
+      "file": "generated-turnaround-v1.webp",
+      "kind": "generated",
+      "roi": [
+        0.5,
+        0,
+        0.5,
+        0.5
+      ],
+      "source": "Built-in image generation, official frontal portrait as identity reference",
+      "sourceSHA256": "f78b20e836b20b50e278574d9c3b5c5068b42f78c56bc644807ec5856fdd51b5",
+      "yawDegrees": 25.1
+    },
+    {
+      "view": "left",
+      "file": "generated-turnaround-v1.webp",
+      "kind": "generated",
+      "roi": [
+        0,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "source": "Built-in image generation, official frontal portrait as identity reference",
+      "sourceSHA256": "f78b20e836b20b50e278574d9c3b5c5068b42f78c56bc644807ec5856fdd51b5",
+      "yawDegrees": -47.8
+    },
+    {
+      "view": "right",
+      "file": "generated-turnaround-v1.webp",
+      "kind": "generated",
+      "roi": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "source": "Built-in image generation, official frontal portrait as identity reference",
+      "sourceSHA256": "f78b20e836b20b50e278574d9c3b5c5068b42f78c56bc644807ec5856fdd51b5",
+      "yawDegrees": 45.8
+    }
+  ],
+  "warnings": [
+    "Сгенерированные ракурсы — художественные оценки; не реальные фотографии и не измерения головы."
+  ],
+  "likenessApproved": false
+}

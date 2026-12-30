@@ -1,0 +1,13 @@
+.shootout-setup{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:10px 0}
+.shootout-setup label{display:grid;gap:6px;font-size:8px;letter-spacing:1px;color:#9cb3c7}
+.shootout-setup select{width:100%;min-width:0;padding:9px 6px;background:#14283b;border:1px solid #46627a;color:#edf5fa;font-size:11px}
+.shootout-setup p{grid-column:1/-1;margin:0;font-size:10px;line-height:1.5;color:#9cb3c7}
+.shootout-setup-mode .menu-content{max-height:calc(100dvh - 145px);overflow-y:auto;scrollbar-width:thin;padding-right:8px;padding-bottom:12px}
+.shootout-hud{position:absolute;top:145px;left:18px;display:grid;gap:7px;padding:12px;background:#0b1b2be6;border:1px solid #35506b;max-width:305px;pointer-events:auto}
+.shootout-hud strong{font-size:11px;color:#dbeaf4}.shootout-hud span,.shootout-hud small{font-size:9px;color:#9cb3c7}.shootout-hud div{display:flex;gap:6px;flex-wrap:wrap}
+.shootout-hud button{padding:9px 7px;border:1px solid #4a657c;background:#193149;font-size:9px}.shootout-hud button[aria-pressed=true]{background:#9d392e;border-color:#f1836f}
+.shootout-mode .match-only,.shootout-mode .touch-actions [data-action=pass],.shootout-mode .touch-actions [data-action=switch],.shootout-mode .touch-actions [data-action=check],.shootout-mode .touch-actions [data-action=body]{display:none}
+.shootout-mode .shootout-only{display:inline!important}
+.mobile-input .shootout-hud{top:72px;left:max(12px,env(safe-area-inset-left));padding:8px;gap:5px;max-width:260px}
+.mobile-input .shootout-hud strong{font-size:9px}.mobile-input .shootout-hud small{font-size:7px}.mobile-input.shootout-mode .player-hud{display:none}
+@media(orientation:landscape) and (max-height:500px){.mobile-input .shootout-setup{clear:both;width:100%;padding-top:8px}.mobile-input.shootout-setup-mode .menu-content{max-height:calc(100dvh - 56px)}}

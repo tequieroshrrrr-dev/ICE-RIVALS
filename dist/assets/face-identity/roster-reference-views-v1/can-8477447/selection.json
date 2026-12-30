@@ -1,0 +1,81 @@
+{
+  "playerId": "can-8477447",
+  "photos": [
+    {
+      "view": "front",
+      "file": "front.png",
+      "kind": "photograph",
+      "source": "Official NHL portrait, NHL id 8477447",
+      "sourceSHA256": "feed9bd9184911ab4a061a095ae9360c40269c3bdf26da98594517108eafaaed",
+      "yawDegrees": -0.2
+    },
+    {
+      "view": "quarterLeft",
+      "file": "generated-turnaround-v1.webp",
+      "kind": "generated",
+      "roi": [
+        0,
+        0,
+        0.5,
+        0.5
+      ],
+      "source": "Built-in image generation, official frontal portrait as identity reference",
+      "sourceSHA256": "fe76fc30bff23fbc5b2df7b301c6df4b92420062488028f79becae6d0cda856f",
+      "yawDegrees": -24.4,
+      "originalSourceSHA256": "8816f6aca05d5d0efa1d9f06ac896cbad0cddfa185934b75ba6a0926e573168d",
+      "encoding": "lossless-webp"
+    },
+    {
+      "view": "quarterRight",
+      "file": "generated-turnaround-v1.webp",
+      "kind": "generated",
+      "roi": [
+        0.5,
+        0,
+        0.5,
+        0.5
+      ],
+      "source": "Built-in image generation, official frontal portrait as identity reference",
+      "sourceSHA256": "fe76fc30bff23fbc5b2df7b301c6df4b92420062488028f79becae6d0cda856f",
+      "yawDegrees": 26.3,
+      "originalSourceSHA256": "8816f6aca05d5d0efa1d9f06ac896cbad0cddfa185934b75ba6a0926e573168d",
+      "encoding": "lossless-webp"
+    },
+    {
+      "view": "left",
+      "file": "generated-turnaround-v1.webp",
+      "kind": "generated",
+      "roi": [
+        0,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "source": "Built-in image generation, official frontal portrait as identity reference",
+      "sourceSHA256": "fe76fc30bff23fbc5b2df7b301c6df4b92420062488028f79becae6d0cda856f",
+      "yawDegrees": -52.5,
+      "originalSourceSHA256": "8816f6aca05d5d0efa1d9f06ac896cbad0cddfa185934b75ba6a0926e573168d",
+      "encoding": "lossless-webp"
+    },
+    {
+      "view": "right",
+      "file": "generated-turnaround-v1.webp",
+      "kind": "generated",
+      "roi": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "source": "Built-in image generation, official frontal portrait as identity reference",
+      "sourceSHA256": "fe76fc30bff23fbc5b2df7b301c6df4b92420062488028f79becae6d0cda856f",
+      "yawDegrees": 51.7,
+      "originalSourceSHA256": "8816f6aca05d5d0efa1d9f06ac896cbad0cddfa185934b75ba6a0926e573168d",
+      "encoding": "lossless-webp"
+    }
+  ],
+  "warnings": [
+    "Сгенерированные ракурсы — художественные оценки; не реальные фотографии и не измерения головы."
+  ],
+  "likenessApproved": false
+}
